@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 03:45 KST",
+  "updatedAt": "2026-12-30 06:36 KST",
   "seasonLabel": "2026년 12월 겨울 시즌",
   "activeSports": [
     "축구",
@@ -10,6 +10,30 @@
     "야구"
   ],
   "games": [
+    {
+      "id": "401879192",
+      "league": "프리미어리그",
+      "sport": "축구",
+      "state": "in",
+      "status": "62'",
+      "timeKst": "12/30 05:15",
+      "home": {
+        "name": "Everton",
+        "abbr": "EVE",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+        "winner": false
+      },
+      "away": {
+        "name": "Man City",
+        "abbr": "MNC",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+        "winner": false
+      },
+      "leaders": [],
+      "goals": []
+    },
     {
       "id": "401884697",
       "league": "분데스리가",
@@ -91,6 +115,61 @@
       "goals": [
         "⚽ H. Hee-Chan (30')",
         "⚽ T. Kleindienst (50')"
+      ]
+    },
+    {
+      "id": "401879190",
+      "league": "프리미어리그",
+      "sport": "축구",
+      "state": "post",
+      "status": "FT",
+      "timeKst": "12/30 04:30",
+      "home": {
+        "name": "Hull",
+        "abbr": "HUL",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+        "winner": false
+      },
+      "away": {
+        "name": "Leeds",
+        "abbr": "LEE",
+        "score": "5",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+        "winner": true
+      },
+      "leaders": [],
+      "goals": [
+        "⚽ D. Calvert-Lewin (5')",
+        "⚽ J. Justin (37')",
+        "⚽ N. Elvedi (40')"
+      ]
+    },
+    {
+      "id": "401879186",
+      "league": "프리미어리그",
+      "sport": "축구",
+      "state": "post",
+      "status": "FT",
+      "timeKst": "12/30 04:30",
+      "home": {
+        "name": "Spurs",
+        "abbr": "TOT",
+        "score": "1",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+        "winner": false
+      },
+      "away": {
+        "name": "Brighton",
+        "abbr": "BHA",
+        "score": "1",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+        "winner": false
+      },
+      "leaders": [],
+      "goals": [
+        "⚽ O. Marmoush (4')",
+        "⚽ C. Kostoulas (33')"
       ]
     },
     {
@@ -775,153 +854,6 @@
           "stat": "Goals",
           "player": "E. Lepaul",
           "value": "12"
-        }
-      ],
-      "goals": []
-    },
-    {
-      "id": "401879190",
-      "league": "프리미어리그",
-      "sport": "축구",
-      "state": "pre",
-      "status": "Scheduled",
-      "timeKst": "12/30 04:30",
-      "home": {
-        "name": "Hull",
-        "abbr": "HUL",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-        "winner": false
-      },
-      "away": {
-        "name": "Leeds",
-        "abbr": "LEE",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-        "winner": false
-      },
-      "leaders": [
-        {
-          "team": "HUL",
-          "stat": "Goals",
-          "player": "O. McBurnie",
-          "value": "7"
-        },
-        {
-          "team": "HUL",
-          "stat": "Goals",
-          "player": "O. McBurnie",
-          "value": "7"
-        },
-        {
-          "team": "LEE",
-          "stat": "Goals",
-          "player": "D. Calvert-Lewin",
-          "value": "9"
-        },
-        {
-          "team": "LEE",
-          "stat": "Goals",
-          "player": "D. Calvert-Lewin",
-          "value": "9"
-        }
-      ],
-      "goals": []
-    },
-    {
-      "id": "401879186",
-      "league": "프리미어리그",
-      "sport": "축구",
-      "state": "pre",
-      "status": "Scheduled",
-      "timeKst": "12/30 04:30",
-      "home": {
-        "name": "Spurs",
-        "abbr": "TOT",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-        "winner": false
-      },
-      "away": {
-        "name": "Brighton",
-        "abbr": "BHA",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-        "winner": false
-      },
-      "leaders": [
-        {
-          "team": "TOT",
-          "stat": "Goals",
-          "player": "J. Maddison",
-          "value": "5"
-        },
-        {
-          "team": "TOT",
-          "stat": "Goals",
-          "player": "J. Maddison",
-          "value": "5"
-        },
-        {
-          "team": "BHA",
-          "stat": "Goals",
-          "player": "P. Gross",
-          "value": "6"
-        },
-        {
-          "team": "BHA",
-          "stat": "Goals",
-          "player": "P. Gross",
-          "value": "6"
-        }
-      ],
-      "goals": []
-    },
-    {
-      "id": "401879192",
-      "league": "프리미어리그",
-      "sport": "축구",
-      "state": "pre",
-      "status": "Scheduled",
-      "timeKst": "12/30 05:15",
-      "home": {
-        "name": "Everton",
-        "abbr": "EVE",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-        "winner": false
-      },
-      "away": {
-        "name": "Man City",
-        "abbr": "MNC",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-        "winner": false
-      },
-      "leaders": [
-        {
-          "team": "EVE",
-          "stat": "Goals",
-          "player": "T. Barry",
-          "value": "7"
-        },
-        {
-          "team": "EVE",
-          "stat": "Goals",
-          "player": "T. Barry",
-          "value": "7"
-        },
-        {
-          "team": "MNC",
-          "stat": "Goals",
-          "player": "E. Haaland",
-          "value": "16"
-        },
-        {
-          "team": "MNC",
-          "stat": "Goals",
-          "player": "E. Haaland",
-          "value": "16"
         }
       ],
       "goals": []
