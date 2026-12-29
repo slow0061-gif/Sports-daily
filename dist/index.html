@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>오늘의 스포츠 경기 브리핑</title>
+<style>
+  :root {
+    --bg: #f2f4f6;
+    --card: #ffffff;
+    --text: #191f28;
+    --sub: #6b7684;
+    --line: #e5e8eb;
+    --blue: #3182f6;
+    --blue-soft: #e8f3ff;
+    --red: #f04452;
+    --red-soft: #feecee;
+    --green: #00b48a;
+    --green-soft: #e6f9f3;
+    --radius: 20px;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
+  }
+  body {
+    padding: max(14px, env(safe-area-inset-top)) 14px max(28px, env(safe-area-inset-bottom));
+    max-width: 520px; margin: 0 auto;
+  }
+  .header {
+    display: flex; align-items: flex-start; justify-content: space-between;
+    gap: 8px; margin-bottom: 12px; padding: 4px 2px;
+  }
+  .header h1 { margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -0.4px; }
+  .header p { margin: 4px 0 0; font-size: 12px; color: var(--sub); font-weight: 600; }
+  .refresh-btn {
+    border: 1px solid var(--line); background: var(--card); color: var(--text);
+    padding: 8px 12px; border-radius: 999px; font-size: 12px; font-weight: 800;
+    cursor: pointer; white-space: nowrap; flex-shrink: 0;
+  }
+  .refresh-btn:active { transform: scale(0.96); }
+  .season-bar {
+    display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px;
+    scrollbar-width: none; -webkit-overflow-scrolling: touch; margin-bottom: 6px;
+  }
+  .season-bar::-webkit-scrollbar { display: none; }
+  .chip {
+    border: 1px solid var(--line); background: var(--card); color: var(--sub);
+    padding: 8px 13px; border-radius: 999px; font-size: 13px; font-weight: 800;
+    white-space: nowrap; cursor: pointer; flex-shrink: 0;
+  }
+  .chip.active { background: var(--blue); border-color: var(--blue); color: #fff; }
+  .chip.off { background: #ebedf0; color: #8b95a1; border-color: transparent; cursor: default; font-weight: 700; }
+  .state-row {
+    display: flex; gap: 6px; margin-bottom: 12px;
+  }
+  .s-chip {
+    border: 1px solid var(--line); background: var(--card); color: var(--sub);
+    padding: 6px 11px; border-radius: 999px; font-size: 12px; font-weight: 700;
+    cursor: pointer;
+  }
+  .s-chip.active { background: var(--text); border-color: var(--text); color: #fff; }
+  .game-card {
+    background: var(--card); border-radius: var(--radius); padding: 15px 16px;
+    box-shadow: 0 4px 16px rgba(25,31,40,0.05); margin-bottom: 10px;
+  }
+  .g-top {
+    display: flex; align-items: center; justify-content: space-between;
+    margin-bottom: 10px; gap: 8px;
+  }
+  .g-league {
+    font-size: 11px; font-weight: 800; color: var(--blue);
+    background: var(--blue-soft); padding: 3px 8px; border-radius: 999px;
+  }
+  .g-status {
+    font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 999px;
+    display: inline-flex; align-items: center; gap: 5px;
+  }
+  .g-status.in { background: var(--red-soft); color: var(--red); }
+  .g-status.post { background: #f2f4f6; color: #4e5968; }
+  .g-status.pre { background: var(--green-soft); color: #008a69; }
+  .dot {
+    width: 6px; height: 6px; border-radius: 999px; background: var(--red);
+    animation: blink 1.2s infinite;
+  }
+  @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
+  .match-grid {
+    display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 8px;
+  }
+  .team {
+    display: flex; flex-direction: column; align-items: center; gap: 5px; text-align: center;
+  }
+  .team-badge {
+    width: 34px; height: 34px; border-radius: 10px; background: #f2f4f6;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 11px; font-weight: 900; color: var(--text);
+  }
+  .team-name { font-size: 13px; font-weight: 800; color: var(--text); line-height: 1.2; }
+  .score-box {
+    display: flex; align-items: center; gap: 8px;
+    font-size: 26px; font-weight: 900; letter-spacing: -0.5px; color: var(--text);
+  }
+  .score-box .dash { color: #adb5bd; font-size: 18px; font-weight: 700; }
+  .win { color: var(--blue); }
+  .leaders {
+    margin-top: 12px; padding-top: 10px; border-top: 1px solid #f2f4f6;
+    display: flex; flex-wrap: wrap; gap: 6px;
+  }
+  .pill {
+    background: #f7f9fb; border: 1px solid #edf0f3;
+    border-radius: 10px; padding: 5px 8px; font-size: 11px; font-weight: 700;
+    color: #333d4b;
+  }
+  .pill b { color: var(--blue); }
+  .empty {
+    background: var(--card); border-radius: var(--radius); padding: 32px 16px;
+    text-align: center; color: var(--sub); font-size: 13px; font-weight: 600;
+  }
+  .foot {
+    text-align: center; font-size: 11px; color: #8b95a1; margin-top: 12px; line-height: 1.5;
+  }
+</style>
+</head>
+<body>
+  <div class="header">
+    <div>
+      <h1>🏟️ 오늘의 스포츠 브리핑</h1>
+      <p id="subLine">불러오는 중...</p>
+    </div>
+    <button class="refresh-btn" id="refreshBtn">↻ 새로고침</button>
+  </div>
+
+  <div class="season-bar" id="sportTabs"></div>
+  <div class="state-row" id="stateTabs"></div>
+  <main id="gamesList"></main>
+
+  <div class="foot" id="footLine">
+    시즌별 자동 전환 · 공개 스코어보드 기준 자동 업데이트
+  </div>
+
+<script>
+const REMOTE_DATA_URL = "https://raw.githubusercontent.com/slow0061-gif/Sports-daily/main/data.json";
+const FALLBACK_DATA = {"updatedAt": "2026-12-29 10:35 KST", "seasonLabel": "2026년 12월 겨울 시즌", "activeSports": ["축구", "농구", "아이스하키"], "inactiveSports": ["야구"], "games": [{"id": "401893013", "league": "NHL", "sport": "아이스하키", "state": "in", "status": "6:02 - 2nd", "timeKst": "12/29 09:00", "home": {"name": "Sabres", "abbr": "BUF", "score": "1", "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png", "winner": false}, "away": {"name": "Red Wings", "abbr": "DET", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png", "winner": false}, "leaders": [{"team": "BUF", "stat": "Goals", "player": "T. Thompson", "value": "1"}, {"team": "BUF", "stat": "Points", "player": "T. Thompson", "value": "1"}], "goals": []}, {"id": "401893014", "league": "NHL", "sport": "아이스하키", "state": "in", "status": "5:57 - 2nd", "timeKst": "12/29 09:00", "home": {"name": "Panthers", "abbr": "FLA", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png", "winner": false}, "away": {"name": "Predators", "abbr": "NSH", "score": "1", "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png", "winner": false}, "leaders": [{"team": "NSH", "stat": "Goals", "player": "R. Josi", "value": "1"}, {"team": "NSH", "stat": "Assists", "player": "S. Stamkos", "value": "1"}], "goals": []}, {"id": "401893015", "league": "NHL", "sport": "아이스하키", "state": "in", "status": "5:48 - 2nd", "timeKst": "12/29 09:00", "home": {"name": "Capitals", "abbr": "WSH", "score": "2", "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png", "winner": false}, "away": {"name": "Oilers", "abbr": "EDM", "score": "2", "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png", "winner": false}, "leaders": [{"team": "WSH", "stat": "Goals", "player": "A. Beauvillier", "value": "1"}, {"team": "WSH", "stat": "Assists", "player": "M. Roy", "value": "1"}, {"team": "EDM", "stat": "Goals", "player": "C. McDavid", "value": "1"}, {"team": "EDM", "stat": "Assists", "player": "L. Draisaitl", "value": "2"}], "goals": []}, {"id": "401893016", "league": "NHL", "sport": "아이스하키", "state": "in", "status": "5:27 - 2nd", "timeKst": "12/29 09:00", "home": {"name": "Hurricanes", "abbr": "CAR", "score": "5", "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png", "winner": false}, "away": {"name": "Lightning", "abbr": "TB", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png", "winner": false}, "leaders": [{"team": "CAR", "stat": "Goals", "player": "K. Miller", "value": "1"}, {"team": "CAR", "stat": "Assists", "player": "A. Svechnikov", "value": "2"}], "goals": []}, {"id": "401910207", "league": "NBA", "sport": "농구", "state": "in", "status": "1:59 - 2nd", "timeKst": "12/29 09:30", "home": {"name": "Raptors", "abbr": "TOR", "score": "48", "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png", "winner": false}, "away": {"name": "Pelicans", "abbr": "NO", "score": "50", "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png", "winner": false}, "leaders": [{"team": "TOR", "stat": "Pts", "player": "J. Poeltl", "value": "12"}, {"team": "TOR", "stat": "Reb", "player": "C. Murray-Boyles", "value": "5"}, {"team": "NO", "stat": "Pts", "player": "J. Green", "value": "11"}, {"team": "NO", "stat": "Reb", "player": "D. Queen", "value": "4"}], "goals": []}, {"id": "401910208", "league": "NBA", "sport": "농구", "state": "in", "status": "2:25 - 1st", "timeKst": "12/29 10:00", "home": {"name": "Celtics", "abbr": "BOS", "score": "21", "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png", "winner": false}, "away": {"name": "Cavaliers", "abbr": "CLE", "score": "17", "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png", "winner": false}, "leaders": [{"team": "BOS", "stat": "Pts", "player": "P. George", "value": "6"}, {"team": "BOS", "stat": "Reb", "player": "P. George", "value": "3"}, {"team": "CLE", "stat": "Pts", "player": "J. Harden", "value": "5"}, {"team": "CLE", "stat": "Reb", "player": "J. Allen", "value": "4"}], "goals": []}, {"id": "401893017", "league": "NHL", "sport": "아이스하키", "state": "in", "status": "5:40 - 2nd", "timeKst": "12/29 10:00", "home": {"name": "Jets", "abbr": "WPG", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png", "winner": false}, "away": {"name": "Sharks", "abbr": "SJ", "score": "5", "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png", "winner": false}, "leaders": [{"team": "SJ", "stat": "Goals", "player": "D. Orlov", "value": "1"}, {"team": "SJ", "stat": "Assists", "player": "A. Wennberg", "value": "3"}], "goals": []}, {"id": "401884697", "league": "분데스리가", "sport": "축구", "state": "post", "status": "FT", "timeKst": "12/20 23:30", "home": {"name": "Freiburg", "abbr": "SCF", "score": "2", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png", "winner": true}, "away": {"name": "Stuttgart", "abbr": "VFB", "score": "1", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png", "winner": false}, "leaders": [], "goals": ["⚽ Y. Suzuki (16')", "⚽ M. Mittelstädt (48')", "⚽ K. Goto (90'+4')"]}, {"id": "401884694", "league": "분데스리가", "sport": "축구", "state": "post", "status": "FT", "timeKst": "12/21 01:30", "home": {"name": "Union Berlin", "abbr": "FCU", "score": "1", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png", "winner": false}, "away": {"name": "Hoffenheim", "abbr": "TSG", "score": "5", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png", "winner": true}, "leaders": [], "goals": ["⚽ A. Daghim (6')", "⚽ A. Hlozek (14')", "⚽ A. Daghim (43')"]}, {"id": "401884693", "league": "분데스리가", "sport": "축구", "state": "post", "status": "FT", "timeKst": "12/21 03:30", "home": {"name": "Schalke", "abbr": "S04", "score": "2", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png", "winner": true}, "away": {"name": "Gladbach", "abbr": "BMG", "score": "1", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png", "winner": false}, "leaders": [], "goals": ["⚽ H. Hee-Chan (30')", "⚽ T. Kleindienst (50')"]}, {"id": "401893012", "league": "NHL", "sport": "아이스하키", "state": "post", "status": "Final/OT", "timeKst": "12/29 04:00", "home": {"name": "Wild", "abbr": "MIN", "score": "4", "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png", "winner": true}, "away": {"name": "Golden Knights", "abbr": "VGK", "score": "3", "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png", "winner": false}, "leaders": [{"team": "MIN", "stat": "Goals", "player": "M. Boldy", "value": "1"}, {"team": "MIN", "stat": "Assists", "player": "K. Kaprizov", "value": "2"}, {"team": "VGK", "stat": "Goals", "player": "M. Stone", "value": "1"}, {"team": "VGK", "stat": "Assists", "player": "M. Stone", "value": "1"}], "goals": []}, {"id": "401875057", "league": "세리에A", "sport": "축구", "state": "pre", "status": "Scheduled", "timeKst": "01/02 20:30", "home": {"name": "Cagliari", "abbr": "CAG", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png", "winner": false}, "away": {"name": "Genoa", "abbr": "GEN", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png", "winner": false}, "leaders": [{"team": "CAG", "stat": "Goals", "player": "D. Maldini", "value": "5"}, {"team": "CAG", "stat": "Goals", "player": "D. Maldini", "value": "5"}, {"team": "GEN", "stat": "Goals", "player": "M. Osmajic", "value": "6"}, {"team": "GEN", "stat": "Goals", "player": "M. Osmajic", "value": "6"}], "goals": []}, {"id": "401882750", "league": "라리가", "sport": "축구", "state": "pre", "status": "Scheduled", "timeKst": "01/02 22:00", "home": {"name": "Rayo", "abbr": "RAY", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png", "winner": false}, "away": {"name": "Atlético", "abbr": "ATM", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png", "winner": false}, "leaders": [{"team": "RAY", "stat": "Goals", "player": "S. Camello", "value": "7"}, {"team": "RAY", "stat": "Goals", "player": "S. Camello", "value": "7"}, {"team": "ATM", "stat": "Goals", "player": "A. Grimaldo", "value": "8"}, {"team": "ATM", "stat": "Goals", "player": "A. Grimaldo", "value": "8"}], "goals": []}, {"id": "401875014", "league": "세리에A", "sport": "축구", "state": "pre", "status": "Scheduled", "timeKst": "01/02 23:00", "home": {"name": "Fiorentina", "abbr": "FIO", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png", "winner": false}, "away": {"name": "Lazio", "abbr": "LAZ", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png", "winner": false}, "leaders": [{"team": "FIO", "stat": "Goals", "player": "M. Pellegrino", "value": "7"}, {"team": "FIO", "stat": "Goals", "player": "M. Pellegrino", "value": "7"}, {"team": "LAZ", "stat": "Goals", "player": "T. Noslin", "value": "7"}, {"team": "LAZ", "stat": "Goals", "player": "T. Noslin", "value": "7"}], "goals": []}, {"id": "401875042", "league": "세리에A", "sport": "축구", "state": "pre", "status": "Scheduled", "timeKst": "01/02 23:00", "home": {"name": "Torino", "abbr": "TOR", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png", "winner": false}, "away": {"name": "Venezia", "abbr": "VEN", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png", "winner": false}, "leaders": [{"team": "TOR", "stat": "Goals", "player": "C. Adams", "value": "6"}, {"team": "TOR", "stat": "Goals", "player": "C. Adams", "value": "6"}, {"team": "VEN", "stat": "Goals", "player": "A. Adams", "value": "3"}, {"team": "VEN", "stat": "Goals", "player": "A. Adams", "value": "3"}], "goals": []}, {"id": "401882753", "league": "라리가", "sport": "축구", "state": "pre", "status": "Scheduled", "timeKst": "01/03 00:15", "home": {"name": "Levante", "abbr": "LEV", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png", "winner": false}, "away": {"name": "Valencia", "abbr": "VAL", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png", "winner": false}, "leaders": [{"team": "LEV", "stat": "Goals", "player": "R. Brugué", "value": "5"}, {"team": "LEV", "stat": "Goals", "player": "R. Brugué", "value": "5"}, {"team": "VAL", "stat": "Goals", "player": "A. Danjuma", "value": "3"}, {"team": "VAL", "stat": "Goals", "player": "A. Danjuma", "value": "3"}], "goals": []}, {"id": "401876367", "league": "리그 1", "sport": "축구", "state": "pre", "status": "Scheduled", "timeKst": "01/03 01:00", "home": {"name": "Brest", "abbr": "BRE", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png", "winner": false}, "away": {"name": "Marseille", "abbr": "OLM", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png", "winner": false}, "leaders": [{"team": "BRE", "stat": "Goals", "player": "L. Ajorque", "value": "6"}, {"team": "BRE", "stat": "Goals", "player": "L. Ajorque", "value": "6"}, {"team": "OLM", "stat": "Goals", "player": "A. Gouiri", "value": "11"}, {"team": "OLM", "stat": "Goals", "player": "A. Gouiri", "value": "11"}], "goals": []}, {"id": "401875076", "league": "세리에A", "sport": "축구", "state": "pre", "status": "Scheduled", "timeKst": "01/03 02:00", "home": {"name": "AS Roma", "abbr": "ROMA", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png", "winner": false}, "away": {"name": "Frosinone", "abbr": "FRO", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png", "winner": false}, "leaders": [{"team": "ROMA", "stat": "Goals", "player": "D. Malen", "value": "14"}, {"team": "ROMA", "stat": "Goals", "player": "D. Malen", "value": "14"}, {"team": "FRO", "stat": "Goals", "player": "A. Raimondo", "value": "9"}, {"team": "FRO", "stat": "Goals", "player": "A. Raimondo", "value": "9"}], "goals": []}, {"id": "401882748", "league": "라리가", "sport": "축구", "state": "pre", "status": "Scheduled", "timeKst": "01/03 02:30", "home": {"name": "Real Sociedad", "abbr": "RSO", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png", "winner": false}, "away": {"name": "Osasuna", "abbr": "OSA", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png", "winner": false}, "leaders": [{"team": "RSO", "stat": "Goals", "player": "L. Sucic", "value": "6"}, {"team": "RSO", "stat": "Goals", "player": "L. Sucic", "value": "6"}, {"team": "OSA", "stat": "Goals", "player": "A. Budimir", "value": "10"}, {"team": "OSA", "stat": "Goals", "player": "A. Budimir", "value": "10"}], "goals": []}, {"id": "401874986", "league": "세리에A", "sport": "축구", "state": "pre", "status": "Scheduled", "timeKst": "01/03 04:45", "home": {"name": "Monza", "abbr": "MON", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png", "winner": false}, "away": {"name": "Milan", "abbr": "MIL", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png", "winner": false}, "leaders": [{"team": "MON", "stat": "Goals", "player": "G. Varela", "value": "13"}, {"team": "MON", "stat": "Goals", "player": "G. Varela", "value": "13"}, {"team": "MIL", "stat": "Goals", "player": "C. Pulisic", "value": "7"}, {"team": "MIL", "stat": "Goals", "player": "C. Pulisic", "value": "7"}], "goals": []}, {"id": "401882754", "league": "라리가", "sport": "축구", "state": "pre", "status": "Scheduled", "timeKst": "01/03 05:00", "home": {"name": "Espanyol", "abbr": "ESP", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png", "winner": false}, "away": {"name": "Barcelona", "abbr": "BAR", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png", "winner": false}, "leaders": [{"team": "ESP", "stat": "Goals", "player": "R. Fernández", "value": "9"}, {"team": "ESP", "stat": "Goals", "player": "R. Fernández", "value": "9"}, {"team": "BAR", "stat": "Goals", "player": "Raphinha", "value": "24"}, {"team": "BAR", "stat": "Goals", "player": "Raphinha", "value": "24"}], "goals": []}, {"id": "401876363", "league": "리그 1", "sport": "축구", "state": "pre", "status": "Scheduled", "timeKst": "01/03 05:00", "home": {"name": "Monaco", "abbr": "MON", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png", "winner": false}, "away": {"name": "Nice", "abbr": "NICE", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png", "winner": false}, "leaders": [{"team": "MON", "stat": "Goals", "player": "M. Abline", "value": "4"}, {"team": "MON", "stat": "Goals", "player": "M. Abline", "value": "4"}, {"team": "NICE", "stat": "Goals", "player": "E. Wahi", "value": "9"}, {"team": "NICE", "stat": "Goals", "player": "E. Wahi", "value": "9"}], "goals": []}, {"id": "401876364", "league": "리그 1", "sport": "축구", "state": "pre", "status": "Scheduled", "timeKst": "01/03 05:00", "home": {"name": "Lorient", "abbr": "LOR", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png", "winner": false}, "away": {"name": "Auxerre", "abbr": "AUX", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png", "winner": false}, "leaders": [{"team": "LOR", "stat": "Goals", "player": "M. Koné", "value": "3"}, {"team": "LOR", "stat": "Goals", "player": "M. Koné", "value": "3"}, {"team": "AUX", "stat": "Goals", "player": "C. Archer", "value": "7"}, {"team": "AUX", "stat": "Goals", "player": "C. Archer", "value": "7"}], "goals": []}, {"id": "401876361", "league": "리그 1", "sport": "축구", "state": "pre", "status": "Scheduled", "timeKst": "01/03 05:00", "home": {"name": "Toulouse", "abbr": "TOU", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png", "winner": false}, "away": {"name": "Angers", "abbr": "ANG", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png", "winner": false}, "leaders": [{"team": "TOU", "stat": "Goals", "player": "C. Tengstedt", "value": "6"}, {"team": "TOU", "stat": "Goals", "player": "C. Tengstedt", "value": "6"}, {"team": "ANG", "stat": "Goals", "player": "A. El Ouazzani", "value": "6"}, {"team": "ANG", "stat": "Goals", "player": "A. El Ouazzani", "value": "6"}], "goals": []}, {"id": "401876360", "league": "리그 1", "sport": "축구", "state": "pre", "status": "Scheduled", "timeKst": "01/03 05:00", "home": {"name": "Troyes", "abbr": "TRY", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png", "winner": false}, "away": {"name": "Rennes", "abbr": "REN", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png", "winner": false}, "leaders": [{"team": "TRY", "stat": "Goals", "player": "A. Mille", "value": "3"}, {"team": "TRY", "stat": "Goals", "player": "A. Mille", "value": "3"}, {"team": "REN", "stat": "Goals", "player": "E. Lepaul", "value": "12"}, {"team": "REN", "stat": "Goals", "player": "E. Lepaul", "value": "12"}], "goals": []}, {"id": "401910209", "league": "NBA", "sport": "농구", "state": "pre", "status": "12/28 - 9:00 PM EST", "timeKst": "12/29 11:00", "home": {"name": "Suns", "abbr": "PHX", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png", "winner": false}, "away": {"name": "Warriors", "abbr": "GS", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png", "winner": false}, "leaders": [{"team": "PHX", "stat": "PPG", "player": "D. Booker", "value": "26.6"}, {"team": "PHX", "stat": "RPG", "player": "M. Bridges", "value": "6.5"}, {"team": "GS", "stat": "PPG", "player": "Y. Lendeborg", "value": "18.5"}, {"team": "GS", "stat": "RPG", "player": "Y. Lendeborg", "value": "7.3"}], "goals": []}, {"id": "401893018", "league": "NHL", "sport": "아이스하키", "state": "pre", "status": "12/28 - 9:30 PM EST", "timeKst": "12/29 11:30", "home": {"name": "Canucks", "abbr": "VAN", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png", "winner": false}, "away": {"name": "Kings", "abbr": "LA", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png", "winner": false}, "leaders": [{"team": "VAN", "stat": "Goals", "player": "J. Lekkerimaki", "value": "11"}, {"team": "VAN", "stat": "Assists", "player": "B. Boeser", "value": "23"}, {"team": "LA", "stat": "Goals", "player": "A. Laferriere", "value": "15"}, {"team": "LA", "stat": "Assists", "player": "A. Panarin", "value": "30"}], "goals": []}, {"id": "401910210", "league": "NBA", "sport": "농구", "state": "pre", "status": "12/28 - 10:30 PM EST", "timeKst": "12/29 12:30", "home": {"name": "Nuggets", "abbr": "DEN", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png", "winner": false}, "away": {"name": "Timberwolves", "abbr": "MIN", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png", "winner": false}, "leaders": [{"team": "DEN", "stat": "PPG", "player": "J. Murray", "value": "26.6"}, {"team": "DEN", "stat": "RPG", "player": "N. Jokic", "value": "10.0"}, {"team": "MIN", "stat": "PPG", "player": "L. Ball", "value": "19.0"}, {"team": "MIN", "stat": "RPG", "player": "R. Gobert", "value": "10.6"}], "goals": []}, {"id": "401879190", "league": "프리미어리그", "sport": "축구", "state": "pre", "status": "Scheduled", "timeKst": "12/30 04:30", "home": {"name": "Hull", "abbr": "HUL", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png", "winner": false}, "away": {"name": "Leeds", "abbr": "LEE", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png", "winner": false}, "leaders": [{"team": "HUL", "stat": "Goals", "player": "O. McBurnie", "value": "7"}, {"team": "HUL", "stat": "Goals", "player": "O. McBurnie", "value": "7"}, {"team": "LEE", "stat": "Goals", "player": "D. Calvert-Lewin", "value": "9"}, {"team": "LEE", "stat": "Goals", "player": "D. Calvert-Lewin", "value": "9"}], "goals": []}, {"id": "401879186", "league": "프리미어리그", "sport": "축구", "state": "pre", "status": "Scheduled", "timeKst": "12/30 04:30", "home": {"name": "Spurs", "abbr": "TOT", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png", "winner": false}, "away": {"name": "Brighton", "abbr": "BHA", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png", "winner": false}, "leaders": [{"team": "TOT", "stat": "Goals", "player": "J. Maddison", "value": "5"}, {"team": "TOT", "stat": "Goals", "player": "J. Maddison", "value": "5"}, {"team": "BHA", "stat": "Goals", "player": "P. Gross", "value": "6"}, {"team": "BHA", "stat": "Goals", "player": "P. Gross", "value": "6"}], "goals": []}, {"id": "401879192", "league": "프리미어리그", "sport": "축구", "state": "pre", "status": "Scheduled", "timeKst": "12/30 05:15", "home": {"name": "Everton", "abbr": "EVE", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png", "winner": false}, "away": {"name": "Man City", "abbr": "MNC", "score": "0", "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png", "winner": false}, "leaders": [{"team": "EVE", "stat": "Goals", "player": "T. Barry", "value": "7"}, {"team": "EVE", "stat": "Goals", "player": "T. Barry", "value": "7"}, {"team": "MNC", "stat": "Goals", "player": "E. Haaland", "value": "16"}, {"team": "MNC", "stat": "Goals", "player": "E. Haaland", "value": "16"}], "goals": []}]};
+const EMOJI = {"전체":"✨","축구":"⚽","농구":"🏀","아이스하키":"🏒","야구":"⚾"};
+
+let dataset = FALLBACK_DATA;
+let selSport = "전체";
+let selState = "all";
+
+function renderTabs() {
+  const bar = document.getElementById("sportTabs");
+  const active = dataset.activeSports || [];
+  const inactive = dataset.inactiveSports || [];
+  const tabs = ["전체", ...active];
+  bar.innerHTML = tabs.map(s =>
+    `<button class="chip ${selSport===s?'active':''}" data-s="${s}">${EMOJI[s]||''} ${s}</button>`
+  ).join("") + inactive.map(s =>
+    `<span class="chip off">${EMOJI[s]||''} ${s} (비시즌)</span>`
+  ).join("");
+  bar.querySelectorAll(".chip[data-s]").forEach(b => {
+    b.onclick = () => { selSport = b.dataset.s; renderTabs(); renderGames(); };
+  });
+
+  const stBar = document.getElementById("stateTabs");
+  const states = [["all","전체"],["in","진행중"],["post","종료"],["pre","예정"]];
+  stBar.innerHTML = states.map(([k,v]) =>
+    `<button class="s-chip ${selState===k?'active':''}" data-st="${k}">${v}</button>`
+  ).join("");
+  stBar.querySelectorAll(".s-chip").forEach(b => {
+    b.onclick = () => { selState = b.dataset.st; renderTabs(); renderGames(); };
+  });
+}
+
+function renderGames() {
+  const root = document.getElementById("gamesList");
+  const list = (dataset.games || []).filter(g =>
+    (selSport === "전체" || g.sport === selSport) &&
+    (selState === "all" || g.state === selState)
+  );
+  if (!list.length) {
+    root.innerHTML = `<div class="empty">조건에 맞는 경기가 없습니다.</div>`;
+    return;
+  }
+  root.innerHTML = list.map(g => {
+    const stLabel = g.state === "in"
+      ? `<span class="dot"></span>${g.status || '진행중'}`
+      : g.state === "post"
+        ? `종료 · ${g.status || ''}`
+        : `${g.timeKst} 예정`;
+    const scoreHtml = g.state === "pre"
+      ? `<div class="score-box"><span class="dash">VS</span></div>`
+      : `<div class="score-box">
+           <span class="${g.away.winner?'win':''}">${g.away.score}</span>
+           <span class="dash">:</span>
+           <span class="${g.home.winner?'win':''}">${g.home.score}</span>
+         </div>`;
+    const pills = [];
+    (g.goals || []).forEach(txt => pills.push(`<span class="pill">${txt}</span>`));
+    (g.leaders || []).forEach(ld =>
+      pills.push(`<span class="pill"><b>${ld.team}</b> ${ld.stat} · ${ld.player} (${ld.value})</span>`)
+    );
+    return `
+      <article class="game-card">
+        <div class="g-top">
+          <span class="g-league">${EMOJI[g.sport]||''} ${g.league}</span>
+          <span class="g-status ${g.state}">${stLabel}</span>
+        </div>
+        <div class="match-grid">
+          <div class="team">
+            <div class="team-badge">${g.away.abbr || 'AW'}</div>
+            <div class="team-name">${g.away.name}</div>
+          </div>
+          ${scoreHtml}
+          <div class="team">
+            <div class="team-badge">${g.home.abbr || 'HM'}</div>
+            <div class="team-name">${g.home.name}</div>
+          </div>
+        </div>
+        ${pills.length ? `<div class="leaders">${pills.join("")}</div>` : ''}
+      </article>
+    `;
+  }).join("");
+}
+
+function applyHeader(sourceTag) {
+  document.getElementById("subLine").textContent =
+    `${dataset.seasonLabel} · ${dataset.updatedAt} (${sourceTag})`;
+}
+
+async function refreshLive() {
+  try {
+    const res = await fetch(REMOTE_DATA_URL + "?t=" + Date.now(), { cache: "no-store" });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const json = await res.json();
+    if (json && Array.isArray(json.games)) {
+      dataset = json;
+      applyHeader("실시간 연동");
+      renderTabs();
+      renderGames();
+      return;
+    }
+  } catch {}
+  applyHeader("내장 스냅샷");
+}
+
+document.getElementById("refreshBtn").onclick = () => {
+  document.getElementById("subLine").textContent = "최신 경기 불러오는 중...";
+  refreshLive();
+};
+
+applyHeader("초기 로딩");
+renderTabs();
+renderGames();
+refreshLive();
+</script>
+</body>
+</html>
