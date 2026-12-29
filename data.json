@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 13:57 KST",
+  "updatedAt": "2026-12-29 16:11 KST",
   "seasonLabel": "2026년 12월 겨울 시즌",
   "activeSports": [
     "축구",
@@ -10,104 +10,6 @@
     "야구"
   ],
   "games": [
-    {
-      "id": "401893018",
-      "league": "NHL",
-      "sport": "아이스하키",
-      "state": "in",
-      "status": "8:49 - 3rd",
-      "timeKst": "12/29 11:30",
-      "home": {
-        "name": "Canucks",
-        "abbr": "VAN",
-        "score": "2",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
-        "winner": false
-      },
-      "away": {
-        "name": "Kings",
-        "abbr": "LA",
-        "score": "3",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
-        "winner": false
-      },
-      "leaders": [
-        {
-          "team": "VAN",
-          "stat": "Goals",
-          "player": "L. Ohgren",
-          "value": "1"
-        },
-        {
-          "team": "VAN",
-          "stat": "Assists",
-          "player": "B. Boeser",
-          "value": "1"
-        },
-        {
-          "team": "LA",
-          "stat": "Goals",
-          "player": "A. Kempe",
-          "value": "1"
-        },
-        {
-          "team": "LA",
-          "stat": "Assists",
-          "player": "A. Kempe",
-          "value": "1"
-        }
-      ],
-      "goals": []
-    },
-    {
-      "id": "401910210",
-      "league": "NBA",
-      "sport": "농구",
-      "state": "in",
-      "status": "Halftime",
-      "timeKst": "12/29 12:30",
-      "home": {
-        "name": "Nuggets",
-        "abbr": "DEN",
-        "score": "49",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
-        "winner": false
-      },
-      "away": {
-        "name": "Timberwolves",
-        "abbr": "MIN",
-        "score": "68",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-        "winner": false
-      },
-      "leaders": [
-        {
-          "team": "DEN",
-          "stat": "Pts",
-          "player": "N. Jokic",
-          "value": "18"
-        },
-        {
-          "team": "DEN",
-          "stat": "Reb",
-          "player": "N. Jokic",
-          "value": "4"
-        },
-        {
-          "team": "MIN",
-          "stat": "Pts",
-          "player": "J. McDaniels",
-          "value": "15"
-        },
-        {
-          "team": "MIN",
-          "stat": "Reb",
-          "player": "R. Gobert",
-          "value": "11"
-        }
-      ],
-      "goals": []
-    },
     {
       "id": "401884697",
       "league": "분데스리가",
@@ -616,6 +518,104 @@
           "stat": "Reb",
           "player": "C. Bassey",
           "value": "12"
+        }
+      ],
+      "goals": []
+    },
+    {
+      "id": "401893018",
+      "league": "NHL",
+      "sport": "아이스하키",
+      "state": "post",
+      "status": "Final",
+      "timeKst": "12/29 11:30",
+      "home": {
+        "name": "Canucks",
+        "abbr": "VAN",
+        "score": "2",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
+        "winner": false
+      },
+      "away": {
+        "name": "Kings",
+        "abbr": "LA",
+        "score": "3",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
+        "winner": true
+      },
+      "leaders": [
+        {
+          "team": "VAN",
+          "stat": "Goals",
+          "player": "L. Ohgren",
+          "value": "1"
+        },
+        {
+          "team": "VAN",
+          "stat": "Assists",
+          "player": "B. Boeser",
+          "value": "1"
+        },
+        {
+          "team": "LA",
+          "stat": "Goals",
+          "player": "A. Kempe",
+          "value": "1"
+        },
+        {
+          "team": "LA",
+          "stat": "Assists",
+          "player": "A. Kempe",
+          "value": "1"
+        }
+      ],
+      "goals": []
+    },
+    {
+      "id": "401910210",
+      "league": "NBA",
+      "sport": "농구",
+      "state": "post",
+      "status": "Final",
+      "timeKst": "12/29 12:30",
+      "home": {
+        "name": "Nuggets",
+        "abbr": "DEN",
+        "score": "101",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+        "winner": false
+      },
+      "away": {
+        "name": "Timberwolves",
+        "abbr": "MIN",
+        "score": "113",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+        "winner": true
+      },
+      "leaders": [
+        {
+          "team": "DEN",
+          "stat": "Pts",
+          "player": "N. Jokic",
+          "value": "32"
+        },
+        {
+          "team": "DEN",
+          "stat": "Reb",
+          "player": "N. Jokic",
+          "value": "7"
+        },
+        {
+          "team": "MIN",
+          "stat": "Pts",
+          "player": "J. McDaniels",
+          "value": "25"
+        },
+        {
+          "team": "MIN",
+          "stat": "Reb",
+          "player": "R. Gobert",
+          "value": "20"
         }
       ],
       "goals": []
