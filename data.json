@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 03:41 KST",
+  "updatedAt": "2027-01-01 06:31 KST",
   "seasonLabel": "2027년 1월 겨울 시즌",
   "activeSports": [
     "축구",
@@ -11,72 +11,23 @@
   ],
   "games": [
     {
-      "id": "401910226",
-      "league": "NBA",
-      "sport": "농구",
-      "state": "in",
-      "status": "10:45 - 2nd",
-      "timeKst": "01/01 03:00",
-      "home": {
-        "name": "Hornets",
-        "abbr": "CHA",
-        "score": "33",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-        "winner": false
-      },
-      "away": {
-        "name": "Spurs",
-        "abbr": "SA",
-        "score": "27",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-        "winner": false
-      },
-      "leaders": [
-        {
-          "team": "CHA",
-          "stat": "Pts",
-          "player": "B. Miller",
-          "value": "8"
-        },
-        {
-          "team": "CHA",
-          "stat": "Reb",
-          "player": "B. Miller",
-          "value": "4"
-        },
-        {
-          "team": "SA",
-          "stat": "Pts",
-          "player": "V. Wembanyama",
-          "value": "11"
-        },
-        {
-          "team": "SA",
-          "stat": "Reb",
-          "player": "V. Wembanyama",
-          "value": "3"
-        }
-      ],
-      "goals": []
-    },
-    {
       "id": "401893035",
       "league": "NHL",
       "sport": "아이스하키",
-      "state": "pre",
-      "status": "12/31 - 2:00 PM EST",
+      "state": "in",
+      "status": "1:59 - 3rd",
       "timeKst": "01/01 04:00",
       "home": {
         "name": "Senators",
         "abbr": "OTT",
-        "score": "0",
+        "score": "5",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png",
         "winner": false
       },
       "away": {
         "name": "Penguins",
         "abbr": "PIT",
-        "score": "0",
+        "score": "3",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
         "winner": false
       },
@@ -84,26 +35,26 @@
         {
           "team": "OTT",
           "stat": "Goals",
-          "player": "T. Stutzle",
-          "value": "21"
+          "player": "C. Giroux",
+          "value": "2"
         },
         {
           "team": "OTT",
           "stat": "Assists",
-          "player": "T. Stutzle",
-          "value": "23"
+          "player": "S. Pinto",
+          "value": "2"
         },
         {
           "team": "PIT",
           "stat": "Goals",
-          "player": "T. Novak",
-          "value": "14"
+          "player": "S. Crosby",
+          "value": "1"
         },
         {
           "team": "PIT",
           "stat": "Assists",
-          "player": "E. Karlsson",
-          "value": "27"
+          "player": "B. Rust",
+          "value": "1"
         }
       ],
       "goals": []
@@ -112,20 +63,20 @@
       "id": "401893036",
       "league": "NHL",
       "sport": "아이스하키",
-      "state": "pre",
-      "status": "12/31 - 2:00 PM EST",
+      "state": "in",
+      "status": "6:53 - 3rd",
       "timeKst": "01/01 04:00",
       "home": {
         "name": "Red Wings",
         "abbr": "DET",
-        "score": "0",
+        "score": "3",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png",
         "winner": false
       },
       "away": {
         "name": "Hurricanes",
         "abbr": "CAR",
-        "score": "0",
+        "score": "4",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png",
         "winner": false
       },
@@ -133,26 +84,26 @@
         {
           "team": "DET",
           "stat": "Goals",
-          "player": "L. Raymond",
-          "value": "16"
+          "player": "K. Kolesar",
+          "value": "1"
         },
         {
           "team": "DET",
           "stat": "Assists",
-          "player": "L. Raymond",
-          "value": "24"
+          "player": "J.T. Compher",
+          "value": "1"
         },
         {
           "team": "CAR",
           "stat": "Goals",
-          "player": "S. Aho",
-          "value": "20"
+          "player": "J. Slavin",
+          "value": "1"
         },
         {
           "team": "CAR",
           "stat": "Assists",
-          "player": "S. Aho",
-          "value": "32"
+          "player": "J. Slavin",
+          "value": "1"
         }
       ],
       "goals": []
@@ -161,20 +112,20 @@
       "id": "401893037",
       "league": "NHL",
       "sport": "아이스하키",
-      "state": "pre",
-      "status": "12/31 - 2:00 PM EST",
+      "state": "in",
+      "status": "8:29 - 3rd",
       "timeKst": "01/01 04:00",
       "home": {
         "name": "Lightning",
         "abbr": "TB",
-        "score": "0",
+        "score": "1",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
         "winner": false
       },
       "away": {
         "name": "Canadiens",
         "abbr": "MTL",
-        "score": "0",
+        "score": "4",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
         "winner": false
       },
@@ -183,25 +134,25 @@
           "team": "TB",
           "stat": "Goals",
           "player": "J. Guentzel",
-          "value": "19"
+          "value": "1"
         },
         {
           "team": "TB",
           "stat": "Assists",
-          "player": "J. Guentzel",
-          "value": "21"
+          "player": "J. Moser",
+          "value": "1"
         },
         {
           "team": "MTL",
           "stat": "Goals",
-          "player": "C. Caufield",
-          "value": "16"
+          "player": "L. Hutson",
+          "value": "1"
         },
         {
           "team": "MTL",
           "stat": "Assists",
           "player": "L. Hutson",
-          "value": "33"
+          "value": "1"
         }
       ],
       "goals": []
@@ -210,20 +161,20 @@
       "id": "401893038",
       "league": "NHL",
       "sport": "아이스하키",
-      "state": "pre",
-      "status": "12/31 - 2:00 PM EST",
+      "state": "in",
+      "status": "3:35 - 3rd",
       "timeKst": "01/01 04:00",
       "home": {
         "name": "Blue Jackets",
         "abbr": "CBJ",
-        "score": "0",
+        "score": "3",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
         "winner": false
       },
       "away": {
         "name": "Capitals",
         "abbr": "WSH",
-        "score": "0",
+        "score": "8",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
         "winner": false
       },
@@ -231,26 +182,26 @@
         {
           "team": "CBJ",
           "stat": "Goals",
-          "player": "K. Johnson",
-          "value": "14"
+          "player": "C. Coyle",
+          "value": "2"
         },
         {
           "team": "CBJ",
           "stat": "Assists",
-          "player": "Z. Werenski",
-          "value": "26"
+          "player": "C. Garland",
+          "value": "2"
         },
         {
           "team": "WSH",
           "stat": "Goals",
-          "player": "A. Tuch",
-          "value": "20"
+          "player": "A. Protas",
+          "value": "2"
         },
         {
           "team": "WSH",
           "stat": "Assists",
-          "player": "D. Strome",
-          "value": "22"
+          "player": "T. Wilson",
+          "value": "2"
         }
       ],
       "goals": []
@@ -259,47 +210,47 @@
       "id": "401910227",
       "league": "NBA",
       "sport": "농구",
-      "state": "pre",
-      "status": "12/31 - 3:00 PM EST",
+      "state": "in",
+      "status": "6:01 - 3rd",
       "timeKst": "01/01 05:00",
       "home": {
         "name": "Hawks",
         "abbr": "ATL",
-        "score": "0",
+        "score": "76",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
         "winner": false
       },
       "away": {
         "name": "Bucks",
         "abbr": "MIL",
-        "score": "0",
+        "score": "60",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
         "winner": false
       },
       "leaders": [
         {
           "team": "ATL",
-          "stat": "PPG",
+          "stat": "Pts",
           "player": "N. Alexander-Walker",
-          "value": "20.3"
+          "value": "14"
         },
         {
           "team": "ATL",
-          "stat": "RPG",
-          "player": "D. Daniels",
-          "value": "8.6"
+          "stat": "Reb",
+          "player": "O. Okongwu",
+          "value": "6"
         },
         {
           "team": "MIL",
-          "stat": "PPG",
-          "player": "T. Herro",
-          "value": "20.6"
+          "stat": "Pts",
+          "player": "N. Ament",
+          "value": "13"
         },
         {
           "team": "MIL",
-          "stat": "RPG",
+          "stat": "Reb",
           "player": "K. Ware",
-          "value": "8.3"
+          "value": "11"
         }
       ],
       "goals": []
@@ -308,47 +259,47 @@
       "id": "401910228",
       "league": "NBA",
       "sport": "농구",
-      "state": "pre",
-      "status": "12/31 - 3:00 PM EST",
+      "state": "in",
+      "status": "8:06 - 3rd",
       "timeKst": "01/01 05:00",
       "home": {
         "name": "Cavaliers",
         "abbr": "CLE",
-        "score": "0",
+        "score": "76",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
         "winner": false
       },
       "away": {
         "name": "Clippers",
         "abbr": "LAC",
-        "score": "0",
+        "score": "67",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
         "winner": false
       },
       "leaders": [
         {
           "team": "CLE",
-          "stat": "PPG",
+          "stat": "Pts",
           "player": "D. Mitchell",
-          "value": "25.2"
+          "value": "20"
         },
         {
           "team": "CLE",
-          "stat": "RPG",
-          "player": "J. Allen",
-          "value": "8.4"
+          "stat": "Reb",
+          "player": "E. Mobley",
+          "value": "6"
         },
         {
           "team": "LAC",
-          "stat": "PPG",
-          "player": "B. Lopez",
-          "value": "13.2"
+          "stat": "Pts",
+          "player": "D. Garland",
+          "value": "17"
         },
         {
           "team": "LAC",
-          "stat": "RPG",
-          "player": "B. Lopez",
-          "value": "5.1"
+          "stat": "Reb",
+          "player": "A. Gordon",
+          "value": "6"
         }
       ],
       "goals": []
@@ -357,47 +308,47 @@
       "id": "401910229",
       "league": "NBA",
       "sport": "농구",
-      "state": "pre",
-      "status": "12/31 - 3:00 PM EST",
+      "state": "in",
+      "status": "6:47 - 3rd",
       "timeKst": "01/01 05:00",
       "home": {
         "name": "Pacers",
         "abbr": "IND",
-        "score": "0",
+        "score": "57",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
         "winner": false
       },
       "away": {
         "name": "Magic",
         "abbr": "ORL",
-        "score": "0",
+        "score": "82",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
         "winner": false
       },
       "leaders": [
         {
           "team": "IND",
-          "stat": "PPG",
-          "player": "P. Siakam",
-          "value": "22.0"
+          "stat": "Pts",
+          "player": "A. Nesmith",
+          "value": "18"
         },
         {
           "team": "IND",
-          "stat": "RPG",
+          "stat": "Reb",
           "player": "I. Zubac",
-          "value": "10.4"
+          "value": "10"
         },
         {
           "team": "ORL",
-          "stat": "PPG",
+          "stat": "Pts",
           "player": "D. Bane",
-          "value": "19.3"
+          "value": "20"
         },
         {
           "team": "ORL",
-          "stat": "RPG",
-          "player": "W. Carter Jr.",
-          "value": "8.5"
+          "stat": "Reb",
+          "player": "N. Vucevic",
+          "value": "8"
         }
       ],
       "goals": []
@@ -406,20 +357,20 @@
       "id": "401893039",
       "league": "NHL",
       "sport": "아이스하키",
-      "state": "pre",
-      "status": "12/31 - 3:00 PM EST",
+      "state": "in",
+      "status": "6:46 - 2nd",
       "timeKst": "01/01 05:00",
       "home": {
         "name": "Golden Knights",
         "abbr": "VGK",
-        "score": "0",
+        "score": "2",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png",
         "winner": false
       },
       "away": {
         "name": "Blues",
         "abbr": "STL",
-        "score": "0",
+        "score": "3",
         "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png",
         "winner": false
       },
@@ -427,26 +378,26 @@
         {
           "team": "VGK",
           "stat": "Goals",
-          "player": "M. Stone",
-          "value": "16"
+          "player": "B. Bowman",
+          "value": "1"
         },
         {
           "team": "VGK",
           "stat": "Assists",
-          "player": "M. Marner",
-          "value": "38"
+          "player": "I. Barbashev",
+          "value": "1"
         },
         {
           "team": "STL",
           "stat": "Goals",
-          "player": "J. Snuggerud",
-          "value": "21"
+          "player": "C. McMichael",
+          "value": "1"
         },
         {
           "team": "STL",
           "stat": "Assists",
-          "player": "R. Thomas",
-          "value": "33"
+          "player": "P. Buchnevich",
+          "value": "1"
         }
       ],
       "goals": []
@@ -455,47 +406,96 @@
       "id": "401910230",
       "league": "NBA",
       "sport": "농구",
-      "state": "pre",
-      "status": "12/31 - 4:00 PM EST",
+      "state": "in",
+      "status": "2:12 - 1st",
       "timeKst": "01/01 06:00",
       "home": {
         "name": "Timberwolves",
         "abbr": "MIN",
-        "score": "0",
+        "score": "20",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
         "winner": false
       },
       "away": {
         "name": "Nuggets",
         "abbr": "DEN",
-        "score": "0",
+        "score": "26",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
         "winner": false
       },
       "leaders": [
         {
           "team": "MIN",
-          "stat": "PPG",
-          "player": "L. Ball",
-          "value": "18.8"
+          "stat": "Pts",
+          "player": "A. Dosunmu",
+          "value": "5"
         },
         {
           "team": "MIN",
-          "stat": "RPG",
+          "stat": "Reb",
           "player": "R. Gobert",
-          "value": "10.9"
+          "value": "3"
         },
         {
           "team": "DEN",
-          "stat": "PPG",
-          "player": "J. Murray",
-          "value": "26.3"
+          "stat": "Pts",
+          "player": "C. Braun",
+          "value": "6"
         },
         {
           "team": "DEN",
-          "stat": "RPG",
-          "player": "N. Jokic",
-          "value": "9.9"
+          "stat": "Reb",
+          "player": "C. Braun",
+          "value": "3"
+        }
+      ],
+      "goals": []
+    },
+    {
+      "id": "401910226",
+      "league": "NBA",
+      "sport": "농구",
+      "state": "post",
+      "status": "Final",
+      "timeKst": "01/01 03:00",
+      "home": {
+        "name": "Hornets",
+        "abbr": "CHA",
+        "score": "93",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+        "winner": false
+      },
+      "away": {
+        "name": "Spurs",
+        "abbr": "SA",
+        "score": "115",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+        "winner": true
+      },
+      "leaders": [
+        {
+          "team": "CHA",
+          "stat": "Pts",
+          "player": "G. Allen",
+          "value": "18"
+        },
+        {
+          "team": "CHA",
+          "stat": "Reb",
+          "player": "N. Reid",
+          "value": "7"
+        },
+        {
+          "team": "SA",
+          "stat": "Pts",
+          "player": "V. Wembanyama",
+          "value": "31"
+        },
+        {
+          "team": "SA",
+          "stat": "Reb",
+          "player": "V. Wembanyama",
+          "value": "13"
         }
       ],
       "goals": []
@@ -623,8 +623,8 @@
         {
           "team": "NO",
           "stat": "PPG",
-          "player": "Z. Williamson",
-          "value": "22.2"
+          "player": "J. Fears",
+          "value": "14.9"
         },
         {
           "team": "NO",
