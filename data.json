@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 12:51 KST",
+  "updatedAt": "2027-01-01 16:00 KST",
   "seasonLabel": "2027년 1월 겨울 시즌",
   "activeSports": [
     "축구",
@@ -10,104 +10,6 @@
     "야구"
   ],
   "games": [
-    {
-      "id": "401910234",
-      "league": "NBA",
-      "sport": "농구",
-      "state": "in",
-      "status": "4:32 - 3rd",
-      "timeKst": "01/01 11:00",
-      "home": {
-        "name": "Suns",
-        "abbr": "PHX",
-        "score": "84",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-        "winner": false
-      },
-      "away": {
-        "name": "Knicks",
-        "abbr": "NY",
-        "score": "69",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-        "winner": false
-      },
-      "leaders": [
-        {
-          "team": "PHX",
-          "stat": "Pts",
-          "player": "D. Booker",
-          "value": "26"
-        },
-        {
-          "team": "PHX",
-          "stat": "Reb",
-          "player": "R. Dunn",
-          "value": "6"
-        },
-        {
-          "team": "NY",
-          "stat": "Pts",
-          "player": "J. Brunson",
-          "value": "17"
-        },
-        {
-          "team": "NY",
-          "stat": "Reb",
-          "player": "K. Towns",
-          "value": "14"
-        }
-      ],
-      "goals": []
-    },
-    {
-      "id": "401893041",
-      "league": "NHL",
-      "sport": "아이스하키",
-      "state": "in",
-      "status": "End of 2nd",
-      "timeKst": "01/01 11:00",
-      "home": {
-        "name": "Stars",
-        "abbr": "DAL",
-        "score": "4",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png",
-        "winner": false
-      },
-      "away": {
-        "name": "Rangers",
-        "abbr": "NYR",
-        "score": "3",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png",
-        "winner": false
-      },
-      "leaders": [
-        {
-          "team": "DAL",
-          "stat": "Goals",
-          "player": "W. Johnston",
-          "value": "2"
-        },
-        {
-          "team": "DAL",
-          "stat": "Assists",
-          "player": "J. Benn",
-          "value": "2"
-        },
-        {
-          "team": "NYR",
-          "stat": "Goals",
-          "player": "G. Perreault",
-          "value": "1"
-        },
-        {
-          "team": "NYR",
-          "stat": "Assists",
-          "player": "M. Zibanejad",
-          "value": "2"
-        }
-      ],
-      "goals": []
-    },
     {
       "id": "401910226",
       "league": "NBA",
@@ -839,6 +741,104 @@
           "stat": "Assists",
           "player": "N. Pionk",
           "value": "1"
+        }
+      ],
+      "goals": []
+    },
+    {
+      "id": "401910234",
+      "league": "NBA",
+      "sport": "농구",
+      "state": "post",
+      "status": "Final",
+      "timeKst": "01/01 11:00",
+      "home": {
+        "name": "Suns",
+        "abbr": "PHX",
+        "score": "121",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+        "winner": true
+      },
+      "away": {
+        "name": "Knicks",
+        "abbr": "NY",
+        "score": "102",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+        "winner": false
+      },
+      "leaders": [
+        {
+          "team": "PHX",
+          "stat": "Pts",
+          "player": "D. Booker",
+          "value": "37"
+        },
+        {
+          "team": "PHX",
+          "stat": "Reb",
+          "player": "O. Ighodaro",
+          "value": "8"
+        },
+        {
+          "team": "NY",
+          "stat": "Pts",
+          "player": "K. Towns",
+          "value": "24"
+        },
+        {
+          "team": "NY",
+          "stat": "Reb",
+          "player": "K. Towns",
+          "value": "20"
+        }
+      ],
+      "goals": []
+    },
+    {
+      "id": "401893041",
+      "league": "NHL",
+      "sport": "아이스하키",
+      "state": "post",
+      "status": "Final",
+      "timeKst": "01/01 11:00",
+      "home": {
+        "name": "Stars",
+        "abbr": "DAL",
+        "score": "4",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png",
+        "winner": false
+      },
+      "away": {
+        "name": "Rangers",
+        "abbr": "NYR",
+        "score": "5",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png",
+        "winner": true
+      },
+      "leaders": [
+        {
+          "team": "DAL",
+          "stat": "Goals",
+          "player": "W. Johnston",
+          "value": "2"
+        },
+        {
+          "team": "DAL",
+          "stat": "Assists",
+          "player": "J. Benn",
+          "value": "2"
+        },
+        {
+          "team": "NYR",
+          "stat": "Goals",
+          "player": "T. Kartye",
+          "value": "2"
+        },
+        {
+          "team": "NYR",
+          "stat": "Assists",
+          "player": "G. Perreault",
+          "value": "2"
         }
       ],
       "goals": []
