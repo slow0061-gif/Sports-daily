@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 18:33 KST",
+  "updatedAt": "2027-01-02 21:38 KST",
   "seasonLabel": "2027년 1월 겨울 시즌",
   "activeSports": [
     "축구",
@@ -10,6 +10,58 @@
     "야구"
   ],
   "games": [
+    {
+      "id": "401875057",
+      "league": "세리에A",
+      "sport": "축구",
+      "state": "in",
+      "status": "49'",
+      "timeKst": "01/02 20:30",
+      "home": {
+        "name": "Cagliari",
+        "abbr": "CAG",
+        "score": "2",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+        "winner": false
+      },
+      "away": {
+        "name": "Genoa",
+        "abbr": "GEN",
+        "score": "1",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+        "winner": false
+      },
+      "leaders": [],
+      "goals": [
+        "⚽ D. Sow (24')",
+        "⚽ A. Sugamele (28')",
+        "⚽ A. Sugamele (47')"
+      ]
+    },
+    {
+      "id": "401878728",
+      "league": "프리미어리그",
+      "sport": "축구",
+      "state": "in",
+      "status": "9'",
+      "timeKst": "01/02 21:30",
+      "home": {
+        "name": "Brighton",
+        "abbr": "BHA",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+        "winner": false
+      },
+      "away": {
+        "name": "Man Utd",
+        "abbr": "MAN",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+        "winner": false
+      },
+      "leaders": [],
+      "goals": []
+    },
     {
       "id": "401893042",
       "league": "NHL",
@@ -545,104 +597,6 @@
           "stat": "Reb",
           "player": "D. White",
           "value": "9"
-        }
-      ],
-      "goals": []
-    },
-    {
-      "id": "401875057",
-      "league": "세리에A",
-      "sport": "축구",
-      "state": "pre",
-      "status": "Scheduled",
-      "timeKst": "01/02 20:30",
-      "home": {
-        "name": "Cagliari",
-        "abbr": "CAG",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-        "winner": false
-      },
-      "away": {
-        "name": "Genoa",
-        "abbr": "GEN",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-        "winner": false
-      },
-      "leaders": [
-        {
-          "team": "CAG",
-          "stat": "Goals",
-          "player": "D. Maldini",
-          "value": "5"
-        },
-        {
-          "team": "CAG",
-          "stat": "Goals",
-          "player": "D. Maldini",
-          "value": "5"
-        },
-        {
-          "team": "GEN",
-          "stat": "Goals",
-          "player": "M. Osmajic",
-          "value": "6"
-        },
-        {
-          "team": "GEN",
-          "stat": "Goals",
-          "player": "M. Osmajic",
-          "value": "6"
-        }
-      ],
-      "goals": []
-    },
-    {
-      "id": "401878728",
-      "league": "프리미어리그",
-      "sport": "축구",
-      "state": "pre",
-      "status": "Scheduled",
-      "timeKst": "01/02 21:30",
-      "home": {
-        "name": "Brighton",
-        "abbr": "BHA",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-        "winner": false
-      },
-      "away": {
-        "name": "Man Utd",
-        "abbr": "MAN",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-        "winner": false
-      },
-      "leaders": [
-        {
-          "team": "BHA",
-          "stat": "Goals",
-          "player": "P. Gross",
-          "value": "6"
-        },
-        {
-          "team": "BHA",
-          "stat": "Goals",
-          "player": "P. Gross",
-          "value": "6"
-        },
-        {
-          "team": "MAN",
-          "stat": "Goals",
-          "player": "B. Fernandes",
-          "value": "8"
-        },
-        {
-          "team": "MAN",
-          "stat": "Goals",
-          "player": "B. Fernandes",
-          "value": "8"
         }
       ],
       "goals": []
