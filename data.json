@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 09:46 KST",
+  "updatedAt": "2027-01-02 12:41 KST",
   "seasonLabel": "2027년 1월 겨울 시즌",
   "activeSports": [
     "축구",
@@ -11,148 +11,99 @@
   ],
   "games": [
     {
-      "id": "401893046",
-      "league": "NHL",
-      "sport": "아이스하키",
+      "id": "401910239",
+      "league": "NBA",
+      "sport": "농구",
       "state": "in",
-      "status": "End of 2nd",
-      "timeKst": "01/02 08:00",
+      "status": "3:04 - 4th",
+      "timeKst": "01/02 10:30",
       "home": {
-        "name": "Penguins",
-        "abbr": "PIT",
-        "score": "2",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
+        "name": "Rockets",
+        "abbr": "HOU",
+        "score": "97",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
         "winner": false
       },
       "away": {
-        "name": "Wild",
-        "abbr": "MIN",
-        "score": "3",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
+        "name": "Mavericks",
+        "abbr": "DAL",
+        "score": "109",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
         "winner": false
       },
       "leaders": [
         {
-          "team": "PIT",
-          "stat": "Goals",
-          "player": "E. Soderblom",
-          "value": "1"
+          "team": "HOU",
+          "stat": "Pts",
+          "player": "A. Sengun",
+          "value": "19"
         },
         {
-          "team": "PIT",
-          "stat": "Assists",
-          "player": "C. Dewar",
-          "value": "2"
+          "team": "HOU",
+          "stat": "Reb",
+          "player": "A. Thompson",
+          "value": "7"
         },
         {
-          "team": "MIN",
-          "stat": "Goals",
-          "player": "Q. Hughes",
-          "value": "1"
+          "team": "DAL",
+          "stat": "Pts",
+          "player": "S. Aldama",
+          "value": "22"
         },
         {
-          "team": "MIN",
-          "stat": "Assists",
-          "player": "K. Kaprizov",
-          "value": "2"
+          "team": "DAL",
+          "stat": "Reb",
+          "player": "M. Cisse",
+          "value": "12"
         }
       ],
       "goals": []
     },
     {
-      "id": "401910236",
+      "id": "401910240",
       "league": "NBA",
       "sport": "농구",
       "state": "in",
-      "status": "7:55 - 1st",
-      "timeKst": "01/02 09:30",
+      "status": "Halftime",
+      "timeKst": "01/02 11:30",
       "home": {
-        "name": "Pistons",
-        "abbr": "DET",
-        "score": "11",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+        "name": "Jazz",
+        "abbr": "UTAH",
+        "score": "64",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
         "winner": false
       },
       "away": {
-        "name": "Magic",
-        "abbr": "ORL",
-        "score": "9",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+        "name": "Celtics",
+        "abbr": "BOS",
+        "score": "74",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
         "winner": false
       },
       "leaders": [
         {
-          "team": "DET",
+          "team": "UTAH",
           "stat": "Pts",
-          "player": "D. Jenkins",
+          "player": "L. Markkanen",
+          "value": "12"
+        },
+        {
+          "team": "UTAH",
+          "stat": "Reb",
+          "player": "M. Bamba",
+          "value": "4"
+        },
+        {
+          "team": "BOS",
+          "stat": "Pts",
+          "player": "P. George",
+          "value": "25"
+        },
+        {
+          "team": "BOS",
+          "stat": "Reb",
+          "player": "P. George",
           "value": "5"
-        },
-        {
-          "team": "DET",
-          "stat": "Reb",
-          "player": "D. Robinson",
-          "value": "1"
-        },
-        {
-          "team": "ORL",
-          "stat": "Pts",
-          "player": "W. Carter Jr.",
-          "value": "5"
-        },
-        {
-          "team": "ORL",
-          "stat": "Reb",
-          "player": "N. Vucevic",
-          "value": "2"
-        }
-      ],
-      "goals": []
-    },
-    {
-      "id": "401910237",
-      "league": "NBA",
-      "sport": "농구",
-      "state": "in",
-      "status": "9:55 - 1st",
-      "timeKst": "01/02 09:30",
-      "home": {
-        "name": "Raptors",
-        "abbr": "TOR",
-        "score": "5",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-        "winner": false
-      },
-      "away": {
-        "name": "Clippers",
-        "abbr": "LAC",
-        "score": "2",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-        "winner": false
-      },
-      "leaders": [
-        {
-          "team": "TOR",
-          "stat": "Pts",
-          "player": "C. Murray-Boyles",
-          "value": "3"
-        },
-        {
-          "team": "TOR",
-          "stat": "Reb",
-          "player": "C. Murray-Boyles",
-          "value": "1"
-        },
-        {
-          "team": "LAC",
-          "stat": "Pts",
-          "player": "I. Jackson",
-          "value": "2"
-        },
-        {
-          "team": "LAC",
-          "stat": "Reb",
-          "player": "K. Wagler",
-          "value": "1"
         }
       ],
       "goals": []
@@ -432,148 +383,197 @@
       "goals": []
     },
     {
+      "id": "401893046",
+      "league": "NHL",
+      "sport": "아이스하키",
+      "state": "post",
+      "status": "Final",
+      "timeKst": "01/02 08:00",
+      "home": {
+        "name": "Penguins",
+        "abbr": "PIT",
+        "score": "2",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
+        "winner": false
+      },
+      "away": {
+        "name": "Wild",
+        "abbr": "MIN",
+        "score": "5",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
+        "winner": true
+      },
+      "leaders": [
+        {
+          "team": "PIT",
+          "stat": "Goals",
+          "player": "E. Soderblom",
+          "value": "1"
+        },
+        {
+          "team": "PIT",
+          "stat": "Assists",
+          "player": "C. Dewar",
+          "value": "2"
+        },
+        {
+          "team": "MIN",
+          "stat": "Goals",
+          "player": "Q. Hughes",
+          "value": "2"
+        },
+        {
+          "team": "MIN",
+          "stat": "Assists",
+          "player": "K. Kaprizov",
+          "value": "2"
+        }
+      ],
+      "goals": []
+    },
+    {
+      "id": "401910236",
+      "league": "NBA",
+      "sport": "농구",
+      "state": "post",
+      "status": "Final",
+      "timeKst": "01/02 09:30",
+      "home": {
+        "name": "Pistons",
+        "abbr": "DET",
+        "score": "119",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+        "winner": true
+      },
+      "away": {
+        "name": "Magic",
+        "abbr": "ORL",
+        "score": "104",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+        "winner": false
+      },
+      "leaders": [
+        {
+          "team": "DET",
+          "stat": "Pts",
+          "player": "D. Jenkins",
+          "value": "25"
+        },
+        {
+          "team": "DET",
+          "stat": "Reb",
+          "player": "A. Thompson",
+          "value": "10"
+        },
+        {
+          "team": "ORL",
+          "stat": "Pts",
+          "player": "D. Bane",
+          "value": "20"
+        },
+        {
+          "team": "ORL",
+          "stat": "Reb",
+          "player": "D. Bane",
+          "value": "7"
+        }
+      ],
+      "goals": []
+    },
+    {
+      "id": "401910237",
+      "league": "NBA",
+      "sport": "농구",
+      "state": "post",
+      "status": "Final",
+      "timeKst": "01/02 09:30",
+      "home": {
+        "name": "Raptors",
+        "abbr": "TOR",
+        "score": "130",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+        "winner": true
+      },
+      "away": {
+        "name": "Clippers",
+        "abbr": "LAC",
+        "score": "95",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+        "winner": false
+      },
+      "leaders": [
+        {
+          "team": "TOR",
+          "stat": "Pts",
+          "player": "C. Murray-Boyles",
+          "value": "28"
+        },
+        {
+          "team": "TOR",
+          "stat": "Reb",
+          "player": "A. Graves",
+          "value": "14"
+        },
+        {
+          "team": "LAC",
+          "stat": "Pts",
+          "player": "K. Wagler",
+          "value": "27"
+        },
+        {
+          "team": "LAC",
+          "stat": "Reb",
+          "player": "A. Gordon",
+          "value": "9"
+        }
+      ],
+      "goals": []
+    },
+    {
       "id": "401910238",
       "league": "NBA",
       "sport": "농구",
-      "state": "pre",
-      "status": "1/1 - 8:00 PM EST",
+      "state": "post",
+      "status": "Final",
       "timeKst": "01/02 10:00",
       "home": {
         "name": "Bucks",
         "abbr": "MIL",
-        "score": "0",
+        "score": "101",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
         "winner": false
       },
       "away": {
         "name": "76ers",
         "abbr": "PHI",
-        "score": "0",
+        "score": "113",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-        "winner": false
+        "winner": true
       },
       "leaders": [
         {
           "team": "MIL",
-          "stat": "PPG",
+          "stat": "Pts",
           "player": "T. Herro",
-          "value": "20.4"
+          "value": "35"
         },
         {
           "team": "MIL",
-          "stat": "RPG",
+          "stat": "Reb",
           "player": "K. Ware",
-          "value": "8.4"
+          "value": "11"
         },
         {
           "team": "PHI",
-          "stat": "PPG",
-          "player": "T. Maxey",
-          "value": "24.8"
+          "stat": "Pts",
+          "player": "J. Brown",
+          "value": "30"
         },
         {
           "team": "PHI",
-          "stat": "RPG",
-          "player": "J. Embiid",
-          "value": "9.0"
-        }
-      ],
-      "goals": []
-    },
-    {
-      "id": "401910239",
-      "league": "NBA",
-      "sport": "농구",
-      "state": "pre",
-      "status": "1/1 - 8:30 PM EST",
-      "timeKst": "01/02 10:30",
-      "home": {
-        "name": "Rockets",
-        "abbr": "HOU",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-        "winner": false
-      },
-      "away": {
-        "name": "Mavericks",
-        "abbr": "DAL",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-        "winner": false
-      },
-      "leaders": [
-        {
-          "team": "HOU",
-          "stat": "PPG",
-          "player": "A. Sengun",
-          "value": "23.0"
-        },
-        {
-          "team": "HOU",
-          "stat": "RPG",
-          "player": "A. Sengun",
-          "value": "9.2"
-        },
-        {
-          "team": "DAL",
-          "stat": "PPG",
-          "player": "N. Marshall",
-          "value": "10.3"
-        },
-        {
-          "team": "DAL",
-          "stat": "RPG",
-          "player": "M. Johnson Jr.",
-          "value": "5.4"
-        }
-      ],
-      "goals": []
-    },
-    {
-      "id": "401910240",
-      "league": "NBA",
-      "sport": "농구",
-      "state": "pre",
-      "status": "1/1 - 9:30 PM EST",
-      "timeKst": "01/02 11:30",
-      "home": {
-        "name": "Jazz",
-        "abbr": "UTAH",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-        "winner": false
-      },
-      "away": {
-        "name": "Celtics",
-        "abbr": "BOS",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-        "winner": false
-      },
-      "leaders": [
-        {
-          "team": "UTAH",
-          "stat": "PPG",
-          "player": "K. George",
-          "value": "20.2"
-        },
-        {
-          "team": "UTAH",
-          "stat": "RPG",
-          "player": "M. Bamba",
-          "value": "5.6"
-        },
-        {
-          "team": "BOS",
-          "stat": "PPG",
-          "player": "P. George",
-          "value": "18.8"
-        },
-        {
-          "team": "BOS",
-          "stat": "RPG",
-          "player": "N. Queta",
-          "value": "7.6"
+          "stat": "Reb",
+          "player": "L. James",
+          "value": "11"
         }
       ],
       "goals": []
