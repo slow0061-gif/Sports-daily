@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 21:38 KST",
+  "updatedAt": "2027-01-03 00:29 KST",
   "seasonLabel": "2027년 1월 겨울 시즌",
   "activeSports": [
     "축구",
@@ -11,52 +11,202 @@
   ],
   "games": [
     {
-      "id": "401875057",
+      "id": "401875014",
       "league": "세리에A",
       "sport": "축구",
       "state": "in",
-      "status": "49'",
-      "timeKst": "01/02 20:30",
+      "status": "68'",
+      "timeKst": "01/02 23:00",
       "home": {
-        "name": "Cagliari",
-        "abbr": "CAG",
-        "score": "2",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+        "name": "Fiorentina",
+        "abbr": "FIO",
+        "score": "5",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
         "winner": false
       },
       "away": {
-        "name": "Genoa",
-        "abbr": "GEN",
+        "name": "Lazio",
+        "abbr": "LAZ",
         "score": "1",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
         "winner": false
       },
       "leaders": [],
       "goals": [
-        "⚽ D. Sow (24')",
-        "⚽ A. Sugamele (28')",
-        "⚽ A. Sugamele (47')"
+        "⚽ M. Pellegrino (5')",
+        "⚽ W. Gnonto (12')",
+        "⚽ D. Frattesi (24')",
+        "⚽ M. Pellegrino (49')"
       ]
     },
     {
-      "id": "401878728",
-      "league": "프리미어리그",
+      "id": "401875042",
+      "league": "세리에A",
       "sport": "축구",
       "state": "in",
-      "status": "9'",
-      "timeKst": "01/02 21:30",
+      "status": "68'",
+      "timeKst": "01/02 23:00",
       "home": {
-        "name": "Brighton",
-        "abbr": "BHA",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+        "name": "Torino",
+        "abbr": "TOR",
+        "score": "1",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
         "winner": false
       },
       "away": {
-        "name": "Man Utd",
-        "abbr": "MAN",
+        "name": "Venezia",
+        "abbr": "VEN",
+        "score": "1",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+        "winner": false
+      },
+      "leaders": [],
+      "goals": [
+        "⚽ C. Casadei (7')",
+        "⚽ E. Perez (29')"
+      ]
+    },
+    {
+      "id": "401879185",
+      "league": "프리미어리그",
+      "sport": "축구",
+      "state": "in",
+      "status": "29'",
+      "timeKst": "01/03 00:00",
+      "home": {
+        "name": "Arsenal",
+        "abbr": "ARS",
         "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+        "winner": false
+      },
+      "away": {
+        "name": "Ipswich",
+        "abbr": "IPS",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+        "winner": false
+      },
+      "leaders": [],
+      "goals": []
+    },
+    {
+      "id": "401879184",
+      "league": "프리미어리그",
+      "sport": "축구",
+      "state": "in",
+      "status": "29'",
+      "timeKst": "01/03 00:00",
+      "home": {
+        "name": "Brentford",
+        "abbr": "BRE",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+        "winner": false
+      },
+      "away": {
+        "name": "C Palace",
+        "abbr": "CRY",
+        "score": "1",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+        "winner": false
+      },
+      "leaders": [],
+      "goals": [
+        "⚽ D. Osorio (7')"
+      ]
+    },
+    {
+      "id": "401879181",
+      "league": "프리미어리그",
+      "sport": "축구",
+      "state": "in",
+      "status": "30'",
+      "timeKst": "01/03 00:00",
+      "home": {
+        "name": "Liverpool",
+        "abbr": "LIV",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+        "winner": false
+      },
+      "away": {
+        "name": "Coventry",
+        "abbr": "COV",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+        "winner": false
+      },
+      "leaders": [],
+      "goals": []
+    },
+    {
+      "id": "401879179",
+      "league": "프리미어리그",
+      "sport": "축구",
+      "state": "in",
+      "status": "29'",
+      "timeKst": "01/03 00:00",
+      "home": {
+        "name": "Nottm Forest",
+        "abbr": "NFO",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+        "winner": false
+      },
+      "away": {
+        "name": "Fulham",
+        "abbr": "FUL",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+        "winner": false
+      },
+      "leaders": [],
+      "goals": []
+    },
+    {
+      "id": "401879178",
+      "league": "프리미어리그",
+      "sport": "축구",
+      "state": "in",
+      "status": "28'",
+      "timeKst": "01/03 00:00",
+      "home": {
+        "name": "Sunderland",
+        "abbr": "SUN",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+        "winner": false
+      },
+      "away": {
+        "name": "Hull",
+        "abbr": "HUL",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+        "winner": false
+      },
+      "leaders": [],
+      "goals": []
+    },
+    {
+      "id": "401882753",
+      "league": "라리가",
+      "sport": "축구",
+      "state": "in",
+      "status": "14'",
+      "timeKst": "01/03 00:15",
+      "home": {
+        "name": "Levante",
+        "abbr": "LEV",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+        "winner": false
+      },
+      "away": {
+        "name": "Valencia",
+        "abbr": "VAL",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
         "winner": false
       },
       "leaders": [],
@@ -602,445 +752,90 @@
       "goals": []
     },
     {
+      "id": "401875057",
+      "league": "세리에A",
+      "sport": "축구",
+      "state": "post",
+      "status": "FT",
+      "timeKst": "01/02 20:30",
+      "home": {
+        "name": "Cagliari",
+        "abbr": "CAG",
+        "score": "2",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+        "winner": true
+      },
+      "away": {
+        "name": "Genoa",
+        "abbr": "GEN",
+        "score": "1",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+        "winner": false
+      },
+      "leaders": [],
+      "goals": [
+        "⚽ D. Sow (24')",
+        "⚽ A. Sugamele (28')",
+        "⚽ A. Sugamele (47')"
+      ]
+    },
+    {
+      "id": "401878728",
+      "league": "프리미어리그",
+      "sport": "축구",
+      "state": "post",
+      "status": "FT",
+      "timeKst": "01/02 21:30",
+      "home": {
+        "name": "Brighton",
+        "abbr": "BHA",
+        "score": "4",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+        "winner": true
+      },
+      "away": {
+        "name": "Man Utd",
+        "abbr": "MAN",
+        "score": "2",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+        "winner": false
+      },
+      "leaders": [],
+      "goals": [
+        "⚽ M. De Cuyper (9')",
+        "⚽ P. Struijk (47')",
+        "⚽ J. Hinshelwood (49')",
+        "⚽ B. Mbeumo (51')",
+        "⚽ D. Gómez (69')"
+      ]
+    },
+    {
       "id": "401882750",
       "league": "라리가",
       "sport": "축구",
-      "state": "pre",
-      "status": "Scheduled",
+      "state": "post",
+      "status": "FT",
       "timeKst": "01/02 22:00",
       "home": {
         "name": "Rayo",
         "abbr": "RAY",
-        "score": "0",
+        "score": "1",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
         "winner": false
       },
       "away": {
         "name": "Atlético",
         "abbr": "ATM",
-        "score": "0",
+        "score": "2",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-        "winner": false
+        "winner": true
       },
-      "leaders": [
-        {
-          "team": "RAY",
-          "stat": "Goals",
-          "player": "S. Camello",
-          "value": "7"
-        },
-        {
-          "team": "RAY",
-          "stat": "Goals",
-          "player": "S. Camello",
-          "value": "7"
-        },
-        {
-          "team": "ATM",
-          "stat": "Goals",
-          "player": "A. Grimaldo",
-          "value": "8"
-        },
-        {
-          "team": "ATM",
-          "stat": "Goals",
-          "player": "A. Grimaldo",
-          "value": "8"
-        }
-      ],
-      "goals": []
-    },
-    {
-      "id": "401875014",
-      "league": "세리에A",
-      "sport": "축구",
-      "state": "pre",
-      "status": "Scheduled",
-      "timeKst": "01/02 23:00",
-      "home": {
-        "name": "Fiorentina",
-        "abbr": "FIO",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-        "winner": false
-      },
-      "away": {
-        "name": "Lazio",
-        "abbr": "LAZ",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-        "winner": false
-      },
-      "leaders": [
-        {
-          "team": "FIO",
-          "stat": "Goals",
-          "player": "M. Pellegrino",
-          "value": "7"
-        },
-        {
-          "team": "FIO",
-          "stat": "Goals",
-          "player": "M. Pellegrino",
-          "value": "7"
-        },
-        {
-          "team": "LAZ",
-          "stat": "Goals",
-          "player": "T. Noslin",
-          "value": "7"
-        },
-        {
-          "team": "LAZ",
-          "stat": "Goals",
-          "player": "T. Noslin",
-          "value": "7"
-        }
-      ],
-      "goals": []
-    },
-    {
-      "id": "401875042",
-      "league": "세리에A",
-      "sport": "축구",
-      "state": "pre",
-      "status": "Scheduled",
-      "timeKst": "01/02 23:00",
-      "home": {
-        "name": "Torino",
-        "abbr": "TOR",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-        "winner": false
-      },
-      "away": {
-        "name": "Venezia",
-        "abbr": "VEN",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
-        "winner": false
-      },
-      "leaders": [
-        {
-          "team": "TOR",
-          "stat": "Goals",
-          "player": "C. Adams",
-          "value": "6"
-        },
-        {
-          "team": "TOR",
-          "stat": "Goals",
-          "player": "C. Adams",
-          "value": "6"
-        },
-        {
-          "team": "VEN",
-          "stat": "Goals",
-          "player": "A. Adams",
-          "value": "3"
-        },
-        {
-          "team": "VEN",
-          "stat": "Goals",
-          "player": "A. Adams",
-          "value": "3"
-        }
-      ],
-      "goals": []
-    },
-    {
-      "id": "401879185",
-      "league": "프리미어리그",
-      "sport": "축구",
-      "state": "pre",
-      "status": "Scheduled",
-      "timeKst": "01/03 00:00",
-      "home": {
-        "name": "Arsenal",
-        "abbr": "ARS",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-        "winner": false
-      },
-      "away": {
-        "name": "Ipswich",
-        "abbr": "IPS",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-        "winner": false
-      },
-      "leaders": [
-        {
-          "team": "ARS",
-          "stat": "Goals",
-          "player": "K. Havertz",
-          "value": "7"
-        },
-        {
-          "team": "ARS",
-          "stat": "Goals",
-          "player": "K. Havertz",
-          "value": "7"
-        },
-        {
-          "team": "IPS",
-          "stat": "Goals",
-          "player": "L. Davis",
-          "value": "3"
-        },
-        {
-          "team": "IPS",
-          "stat": "Goals",
-          "player": "L. Davis",
-          "value": "3"
-        }
-      ],
-      "goals": []
-    },
-    {
-      "id": "401879184",
-      "league": "프리미어리그",
-      "sport": "축구",
-      "state": "pre",
-      "status": "Scheduled",
-      "timeKst": "01/03 00:00",
-      "home": {
-        "name": "Brentford",
-        "abbr": "BRE",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-        "winner": false
-      },
-      "away": {
-        "name": "C Palace",
-        "abbr": "CRY",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-        "winner": false
-      },
-      "leaders": [
-        {
-          "team": "BRE",
-          "stat": "Goals",
-          "player": "K. Lewis-Potter",
-          "value": "5"
-        },
-        {
-          "team": "BRE",
-          "stat": "Goals",
-          "player": "K. Lewis-Potter",
-          "value": "5"
-        },
-        {
-          "team": "CRY",
-          "stat": "Goals",
-          "player": "J. Mateta",
-          "value": "5"
-        },
-        {
-          "team": "CRY",
-          "stat": "Goals",
-          "player": "J. Mateta",
-          "value": "5"
-        }
-      ],
-      "goals": []
-    },
-    {
-      "id": "401879181",
-      "league": "프리미어리그",
-      "sport": "축구",
-      "state": "pre",
-      "status": "Scheduled",
-      "timeKst": "01/03 00:00",
-      "home": {
-        "name": "Liverpool",
-        "abbr": "LIV",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-        "winner": false
-      },
-      "away": {
-        "name": "Coventry",
-        "abbr": "COV",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-        "winner": false
-      },
-      "leaders": [
-        {
-          "team": "LIV",
-          "stat": "Goals",
-          "player": "A. Isak",
-          "value": "7"
-        },
-        {
-          "team": "LIV",
-          "stat": "Goals",
-          "player": "A. Isak",
-          "value": "7"
-        },
-        {
-          "team": "COV",
-          "stat": "Goals",
-          "player": "J. Rudoni",
-          "value": "5"
-        },
-        {
-          "team": "COV",
-          "stat": "Goals",
-          "player": "J. Rudoni",
-          "value": "5"
-        }
-      ],
-      "goals": []
-    },
-    {
-      "id": "401879179",
-      "league": "프리미어리그",
-      "sport": "축구",
-      "state": "pre",
-      "status": "Scheduled",
-      "timeKst": "01/03 00:00",
-      "home": {
-        "name": "Nottm Forest",
-        "abbr": "NFO",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-        "winner": false
-      },
-      "away": {
-        "name": "Fulham",
-        "abbr": "FUL",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-        "winner": false
-      },
-      "leaders": [
-        {
-          "team": "NFO",
-          "stat": "Goals",
-          "player": "L. Delap",
-          "value": "6"
-        },
-        {
-          "team": "NFO",
-          "stat": "Goals",
-          "player": "L. Delap",
-          "value": "6"
-        },
-        {
-          "team": "FUL",
-          "stat": "Goals",
-          "player": "R. Muniz",
-          "value": "4"
-        },
-        {
-          "team": "FUL",
-          "stat": "Goals",
-          "player": "R. Muniz",
-          "value": "4"
-        }
-      ],
-      "goals": []
-    },
-    {
-      "id": "401879178",
-      "league": "프리미어리그",
-      "sport": "축구",
-      "state": "pre",
-      "status": "Scheduled",
-      "timeKst": "01/03 00:00",
-      "home": {
-        "name": "Sunderland",
-        "abbr": "SUN",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-        "winner": false
-      },
-      "away": {
-        "name": "Hull",
-        "abbr": "HUL",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-        "winner": false
-      },
-      "leaders": [
-        {
-          "team": "SUN",
-          "stat": "Goals",
-          "player": "W. Isidor",
-          "value": "3"
-        },
-        {
-          "team": "SUN",
-          "stat": "Goals",
-          "player": "W. Isidor",
-          "value": "3"
-        },
-        {
-          "team": "HUL",
-          "stat": "Goals",
-          "player": "O. McBurnie",
-          "value": "7"
-        },
-        {
-          "team": "HUL",
-          "stat": "Goals",
-          "player": "O. McBurnie",
-          "value": "7"
-        }
-      ],
-      "goals": []
-    },
-    {
-      "id": "401882753",
-      "league": "라리가",
-      "sport": "축구",
-      "state": "pre",
-      "status": "Scheduled",
-      "timeKst": "01/03 00:15",
-      "home": {
-        "name": "Levante",
-        "abbr": "LEV",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-        "winner": false
-      },
-      "away": {
-        "name": "Valencia",
-        "abbr": "VAL",
-        "score": "0",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-        "winner": false
-      },
-      "leaders": [
-        {
-          "team": "LEV",
-          "stat": "Goals",
-          "player": "R. Brugué",
-          "value": "5"
-        },
-        {
-          "team": "LEV",
-          "stat": "Goals",
-          "player": "R. Brugué",
-          "value": "5"
-        },
-        {
-          "team": "VAL",
-          "stat": "Goals",
-          "player": "A. Danjuma",
-          "value": "3"
-        },
-        {
-          "team": "VAL",
-          "stat": "Goals",
-          "player": "A. Danjuma",
-          "value": "3"
-        }
-      ],
-      "goals": []
+      "leaders": [],
+      "goals": [
+        "⚽ J. Álvarez (21')",
+        "⚽ Á. García (45')",
+        "⚽ G. Simeone (68')"
+      ]
     },
     {
       "id": "401876367",
