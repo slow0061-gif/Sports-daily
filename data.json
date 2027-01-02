@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 12:41 KST",
+  "updatedAt": "2027-01-02 15:46 KST",
   "seasonLabel": "2027년 1월 겨울 시즌",
   "activeSports": [
     "축구",
@@ -10,104 +10,6 @@
     "야구"
   ],
   "games": [
-    {
-      "id": "401910239",
-      "league": "NBA",
-      "sport": "농구",
-      "state": "in",
-      "status": "3:04 - 4th",
-      "timeKst": "01/02 10:30",
-      "home": {
-        "name": "Rockets",
-        "abbr": "HOU",
-        "score": "97",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-        "winner": false
-      },
-      "away": {
-        "name": "Mavericks",
-        "abbr": "DAL",
-        "score": "109",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-        "winner": false
-      },
-      "leaders": [
-        {
-          "team": "HOU",
-          "stat": "Pts",
-          "player": "A. Sengun",
-          "value": "19"
-        },
-        {
-          "team": "HOU",
-          "stat": "Reb",
-          "player": "A. Thompson",
-          "value": "7"
-        },
-        {
-          "team": "DAL",
-          "stat": "Pts",
-          "player": "S. Aldama",
-          "value": "22"
-        },
-        {
-          "team": "DAL",
-          "stat": "Reb",
-          "player": "M. Cisse",
-          "value": "12"
-        }
-      ],
-      "goals": []
-    },
-    {
-      "id": "401910240",
-      "league": "NBA",
-      "sport": "농구",
-      "state": "in",
-      "status": "Halftime",
-      "timeKst": "01/02 11:30",
-      "home": {
-        "name": "Jazz",
-        "abbr": "UTAH",
-        "score": "64",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-        "winner": false
-      },
-      "away": {
-        "name": "Celtics",
-        "abbr": "BOS",
-        "score": "74",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-        "winner": false
-      },
-      "leaders": [
-        {
-          "team": "UTAH",
-          "stat": "Pts",
-          "player": "L. Markkanen",
-          "value": "12"
-        },
-        {
-          "team": "UTAH",
-          "stat": "Reb",
-          "player": "M. Bamba",
-          "value": "4"
-        },
-        {
-          "team": "BOS",
-          "stat": "Pts",
-          "player": "P. George",
-          "value": "25"
-        },
-        {
-          "team": "BOS",
-          "stat": "Reb",
-          "player": "P. George",
-          "value": "5"
-        }
-      ],
-      "goals": []
-    },
     {
       "id": "401893042",
       "league": "NHL",
@@ -574,6 +476,104 @@
           "stat": "Reb",
           "player": "L. James",
           "value": "11"
+        }
+      ],
+      "goals": []
+    },
+    {
+      "id": "401910239",
+      "league": "NBA",
+      "sport": "농구",
+      "state": "post",
+      "status": "Final",
+      "timeKst": "01/02 10:30",
+      "home": {
+        "name": "Rockets",
+        "abbr": "HOU",
+        "score": "104",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+        "winner": false
+      },
+      "away": {
+        "name": "Mavericks",
+        "abbr": "DAL",
+        "score": "114",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+        "winner": true
+      },
+      "leaders": [
+        {
+          "team": "HOU",
+          "stat": "Pts",
+          "player": "A. Sengun",
+          "value": "21"
+        },
+        {
+          "team": "HOU",
+          "stat": "Reb",
+          "player": "A. Thompson",
+          "value": "8"
+        },
+        {
+          "team": "DAL",
+          "stat": "Pts",
+          "player": "S. Aldama",
+          "value": "23"
+        },
+        {
+          "team": "DAL",
+          "stat": "Reb",
+          "player": "M. Cisse",
+          "value": "12"
+        }
+      ],
+      "goals": []
+    },
+    {
+      "id": "401910240",
+      "league": "NBA",
+      "sport": "농구",
+      "state": "post",
+      "status": "Final",
+      "timeKst": "01/02 11:30",
+      "home": {
+        "name": "Jazz",
+        "abbr": "UTAH",
+        "score": "107",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+        "winner": false
+      },
+      "away": {
+        "name": "Celtics",
+        "abbr": "BOS",
+        "score": "121",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+        "winner": true
+      },
+      "leaders": [
+        {
+          "team": "UTAH",
+          "stat": "Pts",
+          "player": "C. Thomas",
+          "value": "17"
+        },
+        {
+          "team": "UTAH",
+          "stat": "Reb",
+          "player": "M. Bamba",
+          "value": "9"
+        },
+        {
+          "team": "BOS",
+          "stat": "Pts",
+          "player": "P. George",
+          "value": "33"
+        },
+        {
+          "team": "BOS",
+          "stat": "Reb",
+          "player": "D. White",
+          "value": "9"
         }
       ],
       "goals": []
