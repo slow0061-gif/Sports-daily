@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 15:46 KST",
+  "updatedAt": "2027-01-02 18:33 KST",
   "seasonLabel": "2027년 1월 겨울 시즌",
   "activeSports": [
     "축구",
@@ -58,35 +58,6 @@
         }
       ],
       "goals": []
-    },
-    {
-      "id": "401879182",
-      "league": "프리미어리그",
-      "sport": "축구",
-      "state": "post",
-      "status": "FT",
-      "timeKst": "01/02 05:00",
-      "home": {
-        "name": "Leeds",
-        "abbr": "LEE",
-        "score": "3",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-        "winner": true
-      },
-      "away": {
-        "name": "Everton",
-        "abbr": "EVE",
-        "score": "1",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-        "winner": false
-      },
-      "leaders": [],
-      "goals": [
-        "⚽ N. Okafor (9')",
-        "⚽ S. Longstaff (24')",
-        "⚽ D. Calvert-Lewin (45')",
-        "⚽ C. Alcaraz (80')"
-      ]
     },
     {
       "id": "401893043",
@@ -628,6 +599,55 @@
       "goals": []
     },
     {
+      "id": "401878728",
+      "league": "프리미어리그",
+      "sport": "축구",
+      "state": "pre",
+      "status": "Scheduled",
+      "timeKst": "01/02 21:30",
+      "home": {
+        "name": "Brighton",
+        "abbr": "BHA",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+        "winner": false
+      },
+      "away": {
+        "name": "Man Utd",
+        "abbr": "MAN",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+        "winner": false
+      },
+      "leaders": [
+        {
+          "team": "BHA",
+          "stat": "Goals",
+          "player": "P. Gross",
+          "value": "6"
+        },
+        {
+          "team": "BHA",
+          "stat": "Goals",
+          "player": "P. Gross",
+          "value": "6"
+        },
+        {
+          "team": "MAN",
+          "stat": "Goals",
+          "player": "B. Fernandes",
+          "value": "8"
+        },
+        {
+          "team": "MAN",
+          "stat": "Goals",
+          "player": "B. Fernandes",
+          "value": "8"
+        }
+      ],
+      "goals": []
+    },
+    {
       "id": "401882750",
       "league": "라리가",
       "sport": "축구",
@@ -775,6 +795,251 @@
       "goals": []
     },
     {
+      "id": "401879185",
+      "league": "프리미어리그",
+      "sport": "축구",
+      "state": "pre",
+      "status": "Scheduled",
+      "timeKst": "01/03 00:00",
+      "home": {
+        "name": "Arsenal",
+        "abbr": "ARS",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+        "winner": false
+      },
+      "away": {
+        "name": "Ipswich",
+        "abbr": "IPS",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+        "winner": false
+      },
+      "leaders": [
+        {
+          "team": "ARS",
+          "stat": "Goals",
+          "player": "K. Havertz",
+          "value": "7"
+        },
+        {
+          "team": "ARS",
+          "stat": "Goals",
+          "player": "K. Havertz",
+          "value": "7"
+        },
+        {
+          "team": "IPS",
+          "stat": "Goals",
+          "player": "L. Davis",
+          "value": "3"
+        },
+        {
+          "team": "IPS",
+          "stat": "Goals",
+          "player": "L. Davis",
+          "value": "3"
+        }
+      ],
+      "goals": []
+    },
+    {
+      "id": "401879184",
+      "league": "프리미어리그",
+      "sport": "축구",
+      "state": "pre",
+      "status": "Scheduled",
+      "timeKst": "01/03 00:00",
+      "home": {
+        "name": "Brentford",
+        "abbr": "BRE",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+        "winner": false
+      },
+      "away": {
+        "name": "C Palace",
+        "abbr": "CRY",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+        "winner": false
+      },
+      "leaders": [
+        {
+          "team": "BRE",
+          "stat": "Goals",
+          "player": "K. Lewis-Potter",
+          "value": "5"
+        },
+        {
+          "team": "BRE",
+          "stat": "Goals",
+          "player": "K. Lewis-Potter",
+          "value": "5"
+        },
+        {
+          "team": "CRY",
+          "stat": "Goals",
+          "player": "J. Mateta",
+          "value": "5"
+        },
+        {
+          "team": "CRY",
+          "stat": "Goals",
+          "player": "J. Mateta",
+          "value": "5"
+        }
+      ],
+      "goals": []
+    },
+    {
+      "id": "401879181",
+      "league": "프리미어리그",
+      "sport": "축구",
+      "state": "pre",
+      "status": "Scheduled",
+      "timeKst": "01/03 00:00",
+      "home": {
+        "name": "Liverpool",
+        "abbr": "LIV",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+        "winner": false
+      },
+      "away": {
+        "name": "Coventry",
+        "abbr": "COV",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+        "winner": false
+      },
+      "leaders": [
+        {
+          "team": "LIV",
+          "stat": "Goals",
+          "player": "A. Isak",
+          "value": "7"
+        },
+        {
+          "team": "LIV",
+          "stat": "Goals",
+          "player": "A. Isak",
+          "value": "7"
+        },
+        {
+          "team": "COV",
+          "stat": "Goals",
+          "player": "J. Rudoni",
+          "value": "5"
+        },
+        {
+          "team": "COV",
+          "stat": "Goals",
+          "player": "J. Rudoni",
+          "value": "5"
+        }
+      ],
+      "goals": []
+    },
+    {
+      "id": "401879179",
+      "league": "프리미어리그",
+      "sport": "축구",
+      "state": "pre",
+      "status": "Scheduled",
+      "timeKst": "01/03 00:00",
+      "home": {
+        "name": "Nottm Forest",
+        "abbr": "NFO",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+        "winner": false
+      },
+      "away": {
+        "name": "Fulham",
+        "abbr": "FUL",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+        "winner": false
+      },
+      "leaders": [
+        {
+          "team": "NFO",
+          "stat": "Goals",
+          "player": "L. Delap",
+          "value": "6"
+        },
+        {
+          "team": "NFO",
+          "stat": "Goals",
+          "player": "L. Delap",
+          "value": "6"
+        },
+        {
+          "team": "FUL",
+          "stat": "Goals",
+          "player": "R. Muniz",
+          "value": "4"
+        },
+        {
+          "team": "FUL",
+          "stat": "Goals",
+          "player": "R. Muniz",
+          "value": "4"
+        }
+      ],
+      "goals": []
+    },
+    {
+      "id": "401879178",
+      "league": "프리미어리그",
+      "sport": "축구",
+      "state": "pre",
+      "status": "Scheduled",
+      "timeKst": "01/03 00:00",
+      "home": {
+        "name": "Sunderland",
+        "abbr": "SUN",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+        "winner": false
+      },
+      "away": {
+        "name": "Hull",
+        "abbr": "HUL",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+        "winner": false
+      },
+      "leaders": [
+        {
+          "team": "SUN",
+          "stat": "Goals",
+          "player": "W. Isidor",
+          "value": "3"
+        },
+        {
+          "team": "SUN",
+          "stat": "Goals",
+          "player": "W. Isidor",
+          "value": "3"
+        },
+        {
+          "team": "HUL",
+          "stat": "Goals",
+          "player": "O. McBurnie",
+          "value": "7"
+        },
+        {
+          "team": "HUL",
+          "stat": "Goals",
+          "player": "O. McBurnie",
+          "value": "7"
+        }
+      ],
+      "goals": []
+    },
+    {
       "id": "401882753",
       "league": "라리가",
       "sport": "축구",
@@ -917,6 +1182,55 @@
           "stat": "Goals",
           "player": "A. Raimondo",
           "value": "9"
+        }
+      ],
+      "goals": []
+    },
+    {
+      "id": "401878729",
+      "league": "프리미어리그",
+      "sport": "축구",
+      "state": "pre",
+      "status": "Scheduled",
+      "timeKst": "01/03 02:30",
+      "home": {
+        "name": "Bournemouth",
+        "abbr": "BOU",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+        "winner": false
+      },
+      "away": {
+        "name": "Aston Villa",
+        "abbr": "AVL",
+        "score": "0",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+        "winner": false
+      },
+      "leaders": [
+        {
+          "team": "BOU",
+          "stat": "Goals",
+          "player": "Evanilson",
+          "value": "6"
+        },
+        {
+          "team": "BOU",
+          "stat": "Goals",
+          "player": "Evanilson",
+          "value": "6"
+        },
+        {
+          "team": "AVL",
+          "stat": "Goals",
+          "player": "N. Jackson",
+          "value": "10"
+        },
+        {
+          "team": "AVL",
+          "stat": "Goals",
+          "player": "N. Jackson",
+          "value": "10"
         }
       ],
       "goals": []
